@@ -183,6 +183,8 @@ p { margin: 0 0 12px; }
 .leaflet-tile-pane { filter: saturate(.75) contrast(.97) brightness(1.02); }
 .mk { background: var(--surface); color: var(--ink); border-radius: 999px; padding: 4px 9px; font-weight: 650; font-size: 13px; box-shadow: var(--shadow-2); white-space: nowrap; border: 1px solid var(--line); transform: translate(-50%, -50%); display: inline-block; transition: transform .15s; }
 .mk:hover, .mk.on { background: var(--ink); color: #fff; transform: translate(-50%, -50%) scale(1.08); }
+.z-low .mk { font-size: 0; padding: 0; width: 14px; height: 14px; background: var(--brand); border: 2.5px solid #fff; box-shadow: 0 2px 6px rgba(21,32,46,.3); }
+.z-low .mk:hover { background: var(--accent); }
 .leaflet-popup-content-wrapper { border-radius: 18px; padding: 0; overflow: hidden; }
 .leaflet-popup-content { margin: 0; width: 240px !important; }
 .pop img { width: 100%; height: 140px; object-fit: cover; }

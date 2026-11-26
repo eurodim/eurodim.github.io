@@ -129,7 +129,7 @@ function card(l) {
       <div class="row1"><span>${esc(cityName(l.city))}, ${esc(countryName(l.country))}</span>${l.rating ? `<span class="rating">${icon('star', 'sm')} ${l.rating.toFixed(2)}</span>` : `<span class="rating muted">${t('card.new')}</span>`}</div>
       <div class="t">${esc(L(l.title))}</div>
       <div class="facts">${t('type.' + l.type)} · ${l.area} м² · ${t('card.guests', { n: l.guests })}</div>
-      <div class="price">${price}${l.longTerm && l.priceMonth ? `<div class="muted xs">${fmt(l.priceMonth)} ${t('card.month')}</div>` : ''}</div>
+      <div class="price">${price}</div>
     </div>
   </a>`;
 }
@@ -182,7 +182,10 @@ async function mapWith(el, items, { zoom, center } = {}) {
     mk.bindPopup(`<a class="pop" href="#/l/${l.id}"><img src="${img(cover(l), 480, 280)}" alt=""><div><b>${esc(L(l.title))}</b><br>${esc(cityName(l.city))} · ${fmt2(l.priceNight)} ${t('card.night')}</div></a>`);
     pts.push([l.lat, l.lng]);
   });
-  if (center) m.setView(center, zoom || 13); else if (pts.length) m.fitBounds(pts, { padding: [40, 40], maxZoom: 13 }); else m.setView([50, 15], 4);
+  if (center) m.setView(center, zoom || 13); else if (pts.length) m.fitBounds(pts, { padding: [24, 24], maxZoom: 13 }); else m.setView([50, 15], 4);
+  // far away: small dots, closer: price tags
+  const zc = () => el.classList.toggle('z-low', m.getZoom() < 7 && items.length > 3);
+  m.on('zoomend', zc); zc();
   cleanup.push(() => m.remove());
   return m;
 }
@@ -191,7 +194,6 @@ async function mapWith(el, items, { zoom, center } = {}) {
 function home() {
   setMeta(null, t('hero.sub'));
   const all = S.listings();
-  const seenC = new Set(); const rec = all.filter(l => !seenC.has(l.country) && seenC.add(l.country)).slice(0, 10);
   const long = all.filter(l => l.longTerm).slice(0, 14);
   app.innerHTML = `
   <section class="hero"><div class="wrap">
@@ -202,16 +204,15 @@ function home() {
     ${searchBar()}
     <div class="chips" style="margin-top:18px">${S.countries().map(c => `<a class="chip" href="#/search?country=${c.code}">${c.flag} ${esc(L(c.name))}</a>`).join('')}</div>
   </div></section>
-  ${rail(t('sec.recommended'), t('sec.recommendedSub'), rec, '#/search')}
+  <section class="section"><div class="wrap">
+    <div class="sec-head reveal"><div><h2>${t('sec.map')}</h2><p>${t('sec.mapSub')}</p></div><a class="btn btn-text" href="#/search?view=map">${t('r.map')} ${icon('chevR', 'sm')}</a></div>
+    <div class="map reveal" id="homeMap"></div>
+  </div></section>
   ${rail(t('sec.long'), t('sec.longSub'), long, '#/search?long=1')}
   <section class="section"><div class="wrap">
     <div class="sec-head reveal"><div><h2>${t('sec.all')}</h2><p>${t('sec.objects', { n: all.length })}</p></div><a class="btn btn-text" href="#/search">${t('sec.seeAll')} ${icon('chevR', 'sm')}</a></div>
     <div class="grid">${all.slice(0, 12).map(card).join('')}</div>
     <p style="text-align:center;margin-top:22px"><a class="btn btn-ghost btn-lg" href="#/search">${t('sec.seeAll')} (${all.length})</a></p>
-  </div></section>
-  <section class="section"><div class="wrap">
-    <div class="sec-head reveal"><div><h2>${t('sec.map')}</h2><p>${t('sec.mapSub')}</p></div><a class="btn btn-text" href="#/search?view=map">${t('r.map')} ${icon('chevR', 'sm')}</a></div>
-    <div class="map reveal" id="homeMap"></div>
   </div></section>
   <section class="section"><div class="wrap split">
     <div class="panel owner-cta reveal">
@@ -335,7 +336,7 @@ function listingPage(id, q) {
     const qt = S.quote(l, st.in, st.out, st.extras, st.g);
     const extrasHtml = S.cat().settings.extras.map(x => `<label class="check"><input type="checkbox" value="${x.id}" ${st.extras.includes(x.id) ? 'checked' : ''}> ${esc(L(x.name))} <span class="muted" style="margin-left:auto">${fmt2(x.price)}${x.per === 'night' ? ' / ' + t('card.night') : ''}</span></label>`).join('');
     $('#bookbox').innerHTML = `
-      <div class="row"><span class="pr">${fmt2(l.priceNight)}</span><span class="muted">${t('card.night')}</span></div>${l.priceMonth ? `<div class="small muted">${fmt2(l.priceMonth)} / ${t('card.month')}</div>` : ''}
+      <div class="row"><span class="pr">${fmt2(l.priceNight)}</span><span class="muted">${t('card.night')}</span></div>
       <div class="dates">
         <div class="field"><label for="bIn">${t('s.checkin')}</label><input id="bIn" type="date" min="${td}" value="${st.in}"></div>
         <div class="field"><label for="bOut">${t('s.checkout')}</label><input id="bOut" type="date" min="${st.in ? S.addDays(st.in, 1) : td}" value="${st.out}"></div>
@@ -343,7 +344,7 @@ function listingPage(id, q) {
       </div>
       <details ${st.extras.length ? 'open' : ''}><summary class="small" style="cursor:pointer;margin:6px 0">${t('p.extras')}</summary><div style="display:grid;gap:8px;margin-top:8px" id="bEx">${extrasHtml}</div></details>
       ${qt.nights > 0 && !qt.error ? `<div class="breakdown">
-        <div><span>${qt.monthly ? t('p.month') + ` (${qt.nights})` : t('p.nights', { p: fmt(l.priceNight), n: qt.nights })}</span><span>${fmt(qt.base)}</span></div>
+        <div><span>${t('p.nights', { p: fmt(l.priceNight), n: qt.nights })}</span><span>${fmt(qt.base)}</span></div>
         ${qt.discount ? `<div class="disc"><span>${t(qt.discLabel)}</span><span>−${fmt(qt.discount)}</span></div>` : ''}
         ${qt.cleaning ? `<div><span>${t('p.clean')}</span><span>${fmt(qt.cleaning)}</span></div>` : ''}
         ${qt.extras ? `<div><span>${t('p.extras')}</span><span>${fmt(qt.extras)}</span></div>` : ''}
@@ -415,7 +416,7 @@ function bookPage(id, q) {
         <div class="mini"><img src="${img(cover(l), 240, 200)}" alt=""><div><b>${esc(L(l.title))}</b><div class="small muted">${esc(cityName(l.city))}, ${esc(countryName(l.country))}</div></div></div>
         <dl class="kv" style="grid-template-columns:110px 1fr;margin:16px 0"><dt>${t('b.dates')}</dt><dd>${dateFmt(q.in)} · ${dateFmt(q.out, { day: 'numeric', month: 'short', year: 'numeric' })}</dd><dt>${t('b.guests')}</dt><dd>${q.g || 1}</dd></dl>
         <div class="breakdown">
-          <div><span>${qt.monthly ? t('p.month') + ` (${qt.nights})` : t('p.nights', { p: fmt(l.priceNight), n: qt.nights })}</span><span>${fmt(qt.base)}</span></div>
+          <div><span>${t('p.nights', { p: fmt(l.priceNight), n: qt.nights })}</span><span>${fmt(qt.base)}</span></div>
           ${qt.discount ? `<div class="disc"><span>${t(qt.discLabel)}</span><span>−${fmt(qt.discount)}</span></div>` : ''}
           ${qt.cleaning ? `<div><span>${t('p.clean')}</span><span>${fmt(qt.cleaning)}</span></div>` : ''}
           ${qt.extras ? `<div><span>${t('p.extras')}</span><span>${fmt(qt.extras)}</span></div>` : ''}

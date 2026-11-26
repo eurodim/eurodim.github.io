@@ -124,7 +124,7 @@ function edit(el, id) {
     </div></div>
 
     <div class="fieldset"><h3>Цены и скидки (в евро)</h3><div class="form-grid">
-      ${num('priceNight', 'Цена за ночь, €', l.priceNight)}${num('priceMonth', 'Цена за месяц, € (0, если нет)', l.priceMonth)}<p class="xs muted full" style="margin:-4px 0 0" id="uahHint"></p>
+      ${num('priceNight', 'Цена за ночь, €', l.priceNight)}${num('discountMonth', 'Скидка от 28 ночей, %', l.discountMonth || 0)}<p class="xs muted full" style="margin:-4px 0 0" id="uahHint"></p>
       ${num('cleaningFee', 'Уборка за бронь', l.cleaningFee)}${num('minNights', 'Минимум ночей', l.minNights)}
       ${num('discountWeek', 'Скидка от 7 ночей, %', l.discountWeek)}${num('promoPct', 'Акция на всё, %', l.promoPct || 0)}
       <div class="field"><label>Условия отмены</label><select class="select" name="cancellation">${[['flexible', 'Гибкие: бесплатно за 24 ч'], ['moderate', 'Средние: бесплатно за 5 дней'], ['strict', 'Строгие: 50% за 14 дней']].map(([k, v]) => `<option value="${k}" ${l.cancellation === k ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
@@ -149,9 +149,9 @@ function edit(el, id) {
   const keepLang = () => { const put = (o, k, v) => { if (v.trim()) o[k] = v.trim(); else delete o[k]; }; l.rules = l.rules || {}; l.instructions = l.instructions || {};
     put(l.title, lang, $('#tTitle').value); put(l.description, lang, $('#tDesc').value); put(l.rules, lang, $('#tRules').value); put(l.instructions, lang, $('#tInstr').value); };
   loadLang();
-  const uahHint = () => { const r = S.cat().settings.rates.UAH || 1; const n = +$('[name=priceNight]').value || 0, m = +$('[name=priceMonth]').value || 0;
+  const uahHint = () => { const r = S.cat().settings.rates.UAH || 1; const n = +$('[name=priceNight]').value || 0, m = 0;
     $('#uahHint').textContent = `На сайте покажется: ${S.money(n, 'UAH')} за ночь${m ? `, ${S.money(m, 'UAH')} за месяц` : ''} (курс ${r} грн за 1 €, меняется в «Настройках»)`; };
-  uahHint(); $('[name=priceNight]').oninput = uahHint; $('[name=priceMonth]').oninput = uahHint;
+  uahHint(); $('[name=priceNight]').oninput = uahHint; 
   $$('#langTabs [data-lang]').forEach(b => b.onclick = () => { keepLang(); lang = b.dataset.lang; $$('#langTabs .chip').forEach(x => x.classList.toggle('on', x === b)); loadLang(); });
   $$('label.chip input[name=am]').forEach(i => i.onchange = () => i.parentElement.classList.toggle('on', i.checked));
   $('[name=country]').onchange = e => { l.country = e.target.value; const c = cs.find(x => x.code === l.country); l.city = c.cities[0]?.id; $('#citySel').innerHTML = cityOpts(); const ct = c.cities[0]; if (ct) setPoint(ct.lat, ct.lng, 12); };
@@ -217,7 +217,7 @@ function edit(el, id) {
     if (!l.title.uk && !Object.keys(l.title).length) return toast('Заполните название (хотя бы на одном языке)');
     if (!l.photos.length) return toast('Добавьте хотя бы одно фото');
     for (const k of ['type', 'tier', 'country', 'city', 'owner', 'status', 'checkIn', 'checkOut', 'cancellation', 'address', 'video']) l[k] = f.get(k) ?? l[k];
-    for (const k of ['area', 'rooms', 'bedrooms', 'bathrooms', 'guests', 'distanceCenter', 'priceNight', 'priceMonth', 'cleaningFee', 'minNights', 'discountWeek', 'promoPct', 'lat', 'lng']) l[k] = +f.get(k) || 0;
+    for (const k of ['area', 'rooms', 'bedrooms', 'bathrooms', 'guests', 'distanceCenter', 'priceNight', 'discountMonth', 'cleaningFee', 'minNights', 'discountWeek', 'promoPct', 'lat', 'lng']) l[k] = +f.get(k) || 0;
     l.longTerm = f.get('longTerm') === 'on'; l.demo = f.get('demo') === 'on'; l.bookable = !l.demo;
     l.amenities = f.getAll('am'); l.blocked = [...blocked].sort();
     l.photos = l.photos.map(p => ({ url: p.url, cat: p.cat }));

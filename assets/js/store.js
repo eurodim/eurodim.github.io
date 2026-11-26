@@ -74,12 +74,11 @@ export function quote(l, a, b, extrasSel = [], guests = 1) {
   if (n <= 0) { q.error = 'p.nonights'; return q; }
   if (n < (l.minNights || 1)) { q.error = 'p.min'; q.min = l.minNights; }
   if (!isAvailable(l, a, b)) q.error = 'p.taken';
-  let base, monthly = false;
-  if (n >= 28 && l.priceMonth) { base = l.priceMonth / 30 * n; monthly = true; } else base = l.priceNight * n;
-  q.base = base; q.monthly = monthly;
+  const base = l.priceNight * n; q.base = base;
   let disc = 0; let discLabel = null;
   if (l.promoPct) { disc += base * l.promoPct / 100; discLabel = 'p.promo'; }
-  if (!monthly && n >= 7 && l.discountWeek) { disc += (base - disc) * l.discountWeek / 100; discLabel = discLabel || 'p.disc'; }
+  const longPct = n >= 28 && l.discountMonth ? l.discountMonth : n >= 7 ? (l.discountWeek || 0) : 0;
+  if (longPct) { disc += (base - disc) * longPct / 100; discLabel = discLabel || 'p.disc'; }
   const clean = l.cleaningFee || 0;
   let extras = 0; for (const id of extrasSel) { const e = s.extras.find(x => x.id === id); if (e) extras += e.per === 'night' ? e.price * n : e.price; }
   const sub = base - disc + clean + extras;

@@ -144,7 +144,7 @@ function caption(l) {
   const am = { wifi: 'Wi‑Fi', washer: 'пральна машина', workspace: 'робоче місце', balcony: 'балкон', ac: 'кондиціонер', parking: 'паркування', dishwasher: 'посудомийна машина', crib: 'дитяче ліжечко', petfriendly: 'можна з тваринами' };
   const list = l.amenities.filter(a => am[a]).slice(0, 4).map(a => am[a]).join(', ');
   const tag = s => '#' + String(s).replace(/[^\p{L}\p{N}]/gu, '');
-  return `${c.flag || ''} ${c.city}, ${c.country}\n${L(l.title)}\n\n${L(l.description).split('. ').slice(0, 2).join('. ').replace(/\.?$/, '.')}\n\n🏠 ${l.area} м², до ${l.guests} гостей\n✨ ${list}\n🔑 Самостійне заселення\n💶 від ${uah(l.priceNight)} (${eur(l.priceNight)}) за ніч${l.longTerm && l.priceMonth ? `, ${uah(l.priceMonth)} (${eur(l.priceMonth)}) за місяць` : ''}\n\nБронювання: ${SITE}#/l/${l.id}\n\n#EuroDim ${tag(c.city)} ${tag('житло' + c.city)} #українцізакордоном #орендаквартири`;
+  return `${c.flag || ''} ${c.city}, ${c.country}\n${L(l.title)}\n\n${L(l.description).split('. ').slice(0, 2).join('. ').replace(/\.?$/, '.')}\n\n🏠 ${l.area} м², до ${l.guests} гостей\n✨ ${list}\n🔑 Самостійне заселення\n💶 від ${uah(l.priceNight)} (${eur(l.priceNight)}) за ніч\n\nБронювання: ${SITE}#/l/${l.id}\n\n#EuroDim ${tag(c.city)} ${tag('житло' + c.city)} #українцізакордоном #орендаквартири`;
 }
 async function render() {
   const l = cat.listings.find(x => x.id === $('gL').value); const [w, h] = SIZES[$('gF').value]; const fmt = $('gF').value;
