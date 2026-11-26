@@ -9,13 +9,14 @@ export const LANGS = [
 export const LOCALE = { uk: 'uk-UA', en: 'en-GB', cs: 'cs-CZ', pl: 'pl-PL', de: 'de-DE' };
 
 const uk = {
+  'l.noReviews': 'Відгуків ще немає. Станьте першим гостем!', 'sec.all': 'Усе житло', 'contact.manager': 'Написати менеджеру {n}', 
   'nav.home': 'Головна', 'nav.search': 'Пошук', 'nav.map': 'Карта', 'nav.favorites': 'Обране', 'nav.owners': 'Власникам', 'nav.support': 'Підтримка', 'nav.trips': 'Мої поїздки', 'nav.admin': 'Адмінка',
   'hero.title': 'Житло в Європі та Україні, як удома',
   'hero.sub': 'Квартири, студії та будинки для поїздок і довгого проживання. Самостійне заселення, зрозумілі ціни, підтримка українською.',
   'trust.1': 'Перевірені господарі', 'trust.2': 'Підтримка українською', 'trust.3': 'Заселення без зустрічі',
   's.where': 'Куди', 's.anyCity': 'Будь-яке місто', 's.anyCountry': 'Усі країни', 's.checkin': 'Заїзд', 's.checkout': 'Виїзд', 's.guests': 'Гості', 's.search': 'Шукати', 's.addDates': 'Додати дати',
   'sec.popular': 'Популярні напрямки', 'sec.popularSub': 'Міста, куди найчастіше їдуть українці',
-  'sec.recommended': 'Рекомендуємо', 'sec.recommendedSub': 'Найкращі оцінки гостей',
+  'sec.recommended': 'Рекомендуємо', 'sec.recommendedSub': 'Вибір нашої команди',
   'sec.budget': 'Недорого', 'sec.budgetSub': 'Найдоступніші ціни за ніч',
   'sec.premium': 'Преміум комфорт', 'sec.premiumSub': 'Більше простору та продуманий інтер\'єр',
   'sec.long': 'Для довгого проживання', 'sec.longSub': 'Місячна ціна та знижки від 7 ночей',
@@ -51,20 +52,21 @@ const uk = {
   'faq.q2': 'Як скасувати бронювання?', 'faq.a2': 'Умови скасування вказані на сторінці кожного житла. Напишіть у підтримку, і ми все оформимо.',
   'faq.q3': 'Які способи оплати доступні?', 'faq.a3': 'Apple Pay, Google Pay, картки Visa і Mastercard, а також банківський переказ.',
   'faq.q4': 'Чи можна жити місяць і довше?', 'faq.a4': 'Так. Для довгого проживання діє місячний тариф і знижки від 7 ночей.',
-  'ftr.about': 'Оренда квартир і будинків у Європі та Україні. Для коротких поїздок і нового життя.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Гостям', 'ftr.hosts': 'Власникам', 'ftr.rights': 'Усі права захищено.', 'ftr.photos': 'Демо-фото: Unsplash', 'ftr.brand': 'Фірмовий стиль',
+  'ftr.about': 'Оренда квартир і будинків у Європі та Україні. Для коротких поїздок і нового життя.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Гостям', 'ftr.hosts': 'Власникам', 'ftr.rights': 'Усі права захищено.', 'ftr.photos': 'Фото: Unsplash', 'ftr.brand': 'Фірмовий стиль',
   'misc.lang': 'Мова', 'misc.cur': 'Валюта', 'misc.install': 'Встановити застосунок', 'misc.back': 'Назад', 'misc.close': 'Закрити', 'misc.notFound': 'Сторінку не знайдено', 'misc.home': 'На головну', 'misc.draft': 'Ви переглядаєте неопубліковані зміни з адмінки.', 'misc.publish': 'Опублікувати', 'misc.of': 'з',
   'cat.all': 'Усі', 'cat.living': 'Вітальня', 'cat.dining': 'Обідня зона', 'cat.work': 'Робоче місце', 'cat.bedroom': 'Спальня', 'cat.kitchen': 'Кухня', 'cat.bathroom': 'Ванна кімната', 'cat.balcony': 'Балкон', 'cat.exterior': 'Будинок', 'cat.other': 'Інше',
   'am.wifi': 'Швидкий Wi‑Fi', 'am.kitchen': 'Кухня', 'am.heating': 'Опалення', 'am.selfcheckin': 'Самостійне заселення', 'am.tv': 'Телевізор', 'am.washer': 'Пральна машина', 'am.workspace': 'Робоче місце', 'am.balcony': 'Балкон', 'am.elevator': 'Ліфт', 'am.dishwasher': 'Посудомийна машина', 'am.crib': 'Дитяче ліжечко', 'am.parking': 'Паркування', 'am.petfriendly': 'Можна з тваринами', 'am.ac': 'Кондиціонер', 'am.coffee': 'Кавоварка', 'am.pool': 'Басейн'
 };
 
 const en = {
+  'l.noReviews': 'No reviews yet. Be the first guest!', 'sec.all': 'All homes', 'contact.manager': 'Message manager {n}', 
   'nav.home': 'Home', 'nav.search': 'Search', 'nav.map': 'Map', 'nav.favorites': 'Saved', 'nav.owners': 'For hosts', 'nav.support': 'Support', 'nav.trips': 'My trips', 'nav.admin': 'Admin',
   'hero.title': 'Homes across Europe and Ukraine, made easy',
   'hero.sub': 'Flats, studios and houses for trips and long stays. Self check-in, clear prices and support in Ukrainian.',
   'trust.1': 'Verified hosts', 'trust.2': 'Support in Ukrainian', 'trust.3': 'Contactless check-in',
   's.where': 'Where', 's.anyCity': 'Any city', 's.anyCountry': 'All countries', 's.checkin': 'Check-in', 's.checkout': 'Check-out', 's.guests': 'Guests', 's.search': 'Search', 's.addDates': 'Add dates',
   'sec.popular': 'Popular destinations', 'sec.popularSub': 'Cities Ukrainians travel to most',
-  'sec.recommended': 'Recommended', 'sec.recommendedSub': 'Top rated by guests',
+  'sec.recommended': 'Recommended', 'sec.recommendedSub': 'Picked by our team',
   'sec.budget': 'Great value', 'sec.budgetSub': 'The most affordable nightly prices',
   'sec.premium': 'Premium comfort', 'sec.premiumSub': 'More space and thoughtful interiors',
   'sec.long': 'For long stays', 'sec.longSub': 'Monthly rates and discounts from 7 nights',
@@ -100,20 +102,21 @@ const en = {
   'faq.q2': 'How do I cancel?', 'faq.a2': 'Each listing shows its cancellation policy. Write to support and we will take care of it.',
   'faq.q3': 'Which payment methods are available?', 'faq.a3': 'Apple Pay, Google Pay, Visa and Mastercard cards, and bank transfer.',
   'faq.q4': 'Can I stay a month or longer?', 'faq.a4': 'Yes. Long stays get a monthly rate and discounts from 7 nights.',
-  'ftr.about': 'Flats and houses to rent across Europe and Ukraine. For short trips and a new life.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Guests', 'ftr.hosts': 'Hosts', 'ftr.rights': 'All rights reserved.', 'ftr.photos': 'Demo photos: Unsplash', 'ftr.brand': 'Brand kit',
+  'ftr.about': 'Flats and houses to rent across Europe and Ukraine. For short trips and a new life.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Guests', 'ftr.hosts': 'Hosts', 'ftr.rights': 'All rights reserved.', 'ftr.photos': 'Photos: Unsplash', 'ftr.brand': 'Brand kit',
   'misc.lang': 'Language', 'misc.cur': 'Currency', 'misc.install': 'Install app', 'misc.back': 'Back', 'misc.close': 'Close', 'misc.notFound': 'Page not found', 'misc.home': 'Go home', 'misc.draft': 'You are viewing unpublished changes from the admin panel.', 'misc.publish': 'Publish', 'misc.of': 'of',
   'cat.all': 'All', 'cat.living': 'Living room', 'cat.dining': 'Dining area', 'cat.work': 'Workspace', 'cat.bedroom': 'Bedroom', 'cat.kitchen': 'Kitchen', 'cat.bathroom': 'Bathroom', 'cat.balcony': 'Balcony', 'cat.exterior': 'Building', 'cat.other': 'Other',
   'am.wifi': 'Fast Wi‑Fi', 'am.kitchen': 'Kitchen', 'am.heating': 'Heating', 'am.selfcheckin': 'Self check-in', 'am.tv': 'TV', 'am.washer': 'Washing machine', 'am.workspace': 'Workspace', 'am.balcony': 'Balcony', 'am.elevator': 'Lift', 'am.dishwasher': 'Dishwasher', 'am.crib': 'Baby cot', 'am.parking': 'Parking', 'am.petfriendly': 'Pets allowed', 'am.ac': 'Air conditioning', 'am.coffee': 'Coffee machine', 'am.pool': 'Pool'
 };
 
 const cs = {
+  'l.noReviews': 'Zatím bez recenzí. Buďte první host!', 'sec.all': 'Všechno ubytování', 'contact.manager': 'Napsat manažerovi {n}', 
   'nav.home': 'Domů', 'nav.search': 'Hledat', 'nav.map': 'Mapa', 'nav.favorites': 'Oblíbené', 'nav.owners': 'Pro majitele', 'nav.support': 'Podpora', 'nav.trips': 'Moje cesty', 'nav.admin': 'Administrace',
   'hero.title': 'Bydlení v Evropě a na Ukrajině jako doma',
   'hero.sub': 'Byty, studia a domy na výlety i delší pobyty. Samostatný příjezd, jasné ceny a podpora v ukrajinštině.',
   'trust.1': 'Ověření hostitelé', 'trust.2': 'Podpora v ukrajinštině', 'trust.3': 'Příjezd bez setkání',
   's.where': 'Kam', 's.anyCity': 'Jakékoli město', 's.anyCountry': 'Všechny země', 's.checkin': 'Příjezd', 's.checkout': 'Odjezd', 's.guests': 'Hosté', 's.search': 'Hledat', 's.addDates': 'Přidat data',
   'sec.popular': 'Oblíbené destinace', 'sec.popularSub': 'Města, kam Ukrajinci jezdí nejčastěji',
-  'sec.recommended': 'Doporučujeme', 'sec.recommendedSub': 'Nejlépe hodnocené hosty',
+  'sec.recommended': 'Doporučujeme', 'sec.recommendedSub': 'Výběr našeho týmu',
   'sec.budget': 'Výhodně', 'sec.budgetSub': 'Nejdostupnější ceny za noc',
   'sec.premium': 'Prémiový komfort', 'sec.premiumSub': 'Více prostoru a promyšlený interiér',
   'sec.long': 'Na dlouhodobé bydlení', 'sec.longSub': 'Měsíční cena a slevy od 7 nocí',
@@ -149,20 +152,21 @@ const cs = {
   'faq.q2': 'Jak zrušit rezervaci?', 'faq.a2': 'Storno podmínky najdete u každé nabídky. Napište podpoře a vše vyřídíme.',
   'faq.q3': 'Jaké způsoby platby jsou k dispozici?', 'faq.a3': 'Apple Pay, Google Pay, karty Visa a Mastercard a bankovní převod.',
   'faq.q4': 'Mohu bydlet měsíc a déle?', 'faq.a4': 'Ano. Pro dlouhodobé pobyty platí měsíční sazba a slevy od 7 nocí.',
-  'ftr.about': 'Pronájem bytů a domů v Evropě a na Ukrajině. Na krátké cesty i nový život.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Hosté', 'ftr.hosts': 'Majitelé', 'ftr.rights': 'Všechna práva vyhrazena.', 'ftr.photos': 'Ukázkové fotky: Unsplash', 'ftr.brand': 'Firemní styl',
+  'ftr.about': 'Pronájem bytů a domů v Evropě a na Ukrajině. Na krátké cesty i nový život.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Hosté', 'ftr.hosts': 'Majitelé', 'ftr.rights': 'Všechna práva vyhrazena.', 'ftr.photos': 'Fotky: Unsplash', 'ftr.brand': 'Firemní styl',
   'misc.lang': 'Jazyk', 'misc.cur': 'Měna', 'misc.install': 'Nainstalovat aplikaci', 'misc.back': 'Zpět', 'misc.close': 'Zavřít', 'misc.notFound': 'Stránka nenalezena', 'misc.home': 'Domů', 'misc.draft': 'Prohlížíte nepublikované změny z administrace.', 'misc.publish': 'Publikovat', 'misc.of': 'z',
   'cat.all': 'Vše', 'cat.living': 'Obývací pokoj', 'cat.dining': 'Jídelna', 'cat.work': 'Pracovní místo', 'cat.bedroom': 'Ložnice', 'cat.kitchen': 'Kuchyně', 'cat.bathroom': 'Koupelna', 'cat.balcony': 'Balkon', 'cat.exterior': 'Dům', 'cat.other': 'Jiné',
   'am.wifi': 'Rychlá Wi‑Fi', 'am.kitchen': 'Kuchyně', 'am.heating': 'Topení', 'am.selfcheckin': 'Samostatný příjezd', 'am.tv': 'Televize', 'am.washer': 'Pračka', 'am.workspace': 'Pracovní místo', 'am.balcony': 'Balkon', 'am.elevator': 'Výtah', 'am.dishwasher': 'Myčka', 'am.crib': 'Dětská postýlka', 'am.parking': 'Parkování', 'am.petfriendly': 'Zvířata povolena', 'am.ac': 'Klimatizace', 'am.coffee': 'Kávovar', 'am.pool': 'Bazén'
 };
 
 const pl = {
+  'l.noReviews': 'Brak opinii. Bądź pierwszym gościem!', 'sec.all': 'Wszystkie oferty', 'contact.manager': 'Napisz do menedżera {n}', 
   'nav.home': 'Start', 'nav.search': 'Szukaj', 'nav.map': 'Mapa', 'nav.favorites': 'Ulubione', 'nav.owners': 'Dla właścicieli', 'nav.support': 'Pomoc', 'nav.trips': 'Moje podróże', 'nav.admin': 'Panel',
   'hero.title': 'Mieszkania w Europie i Ukrainie jak w domu',
   'hero.sub': 'Mieszkania, kawalerki i domy na wyjazdy i dłuższy pobyt. Samodzielne zameldowanie, jasne ceny i pomoc po ukraińsku.',
   'trust.1': 'Sprawdzeni gospodarze', 'trust.2': 'Pomoc po ukraińsku', 'trust.3': 'Zameldowanie bez spotkania',
   's.where': 'Dokąd', 's.anyCity': 'Dowolne miasto', 's.anyCountry': 'Wszystkie kraje', 's.checkin': 'Przyjazd', 's.checkout': 'Wyjazd', 's.guests': 'Goście', 's.search': 'Szukaj', 's.addDates': 'Dodaj daty',
   'sec.popular': 'Popularne kierunki', 'sec.popularSub': 'Miasta, do których Ukraińcy jeżdżą najczęściej',
-  'sec.recommended': 'Polecamy', 'sec.recommendedSub': 'Najwyżej oceniane przez gości',
+  'sec.recommended': 'Polecamy', 'sec.recommendedSub': 'Wybór naszego zespołu',
   'sec.budget': 'Tanio', 'sec.budgetSub': 'Najniższe ceny za noc',
   'sec.premium': 'Komfort premium', 'sec.premiumSub': 'Więcej przestrzeni i przemyślane wnętrza',
   'sec.long': 'Na dłuższy pobyt', 'sec.longSub': 'Cena miesięczna i rabaty od 7 nocy',
@@ -198,20 +202,21 @@ const pl = {
   'faq.q2': 'Jak anulować rezerwację?', 'faq.a2': 'Warunki anulowania są na stronie każdej oferty. Napisz do nas, a wszystko załatwimy.',
   'faq.q3': 'Jakie metody płatności są dostępne?', 'faq.a3': 'Apple Pay, Google Pay, karty Visa i Mastercard oraz przelew bankowy.',
   'faq.q4': 'Czy można mieszkać miesiąc i dłużej?', 'faq.a4': 'Tak. Przy dłuższym pobycie obowiązuje stawka miesięczna i rabaty od 7 nocy.',
-  'ftr.about': 'Wynajem mieszkań i domów w Europie i Ukrainie. Na krótkie wyjazdy i nowe życie.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Goście', 'ftr.hosts': 'Właściciele', 'ftr.rights': 'Wszelkie prawa zastrzeżone.', 'ftr.photos': 'Zdjęcia demo: Unsplash', 'ftr.brand': 'Identyfikacja wizualna',
+  'ftr.about': 'Wynajem mieszkań i domów w Europie i Ukrainie. Na krótkie wyjazdy i nowe życie.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Goście', 'ftr.hosts': 'Właściciele', 'ftr.rights': 'Wszelkie prawa zastrzeżone.', 'ftr.photos': 'Zdjęcia: Unsplash', 'ftr.brand': 'Identyfikacja wizualna',
   'misc.lang': 'Język', 'misc.cur': 'Waluta', 'misc.install': 'Zainstaluj aplikację', 'misc.back': 'Wstecz', 'misc.close': 'Zamknij', 'misc.notFound': 'Nie znaleziono strony', 'misc.home': 'Na stronę główną', 'misc.draft': 'Oglądasz nieopublikowane zmiany z panelu.', 'misc.publish': 'Opublikuj', 'misc.of': 'z',
   'cat.all': 'Wszystkie', 'cat.living': 'Salon', 'cat.dining': 'Jadalnia', 'cat.work': 'Miejsce do pracy', 'cat.bedroom': 'Sypialnia', 'cat.kitchen': 'Kuchnia', 'cat.bathroom': 'Łazienka', 'cat.balcony': 'Balkon', 'cat.exterior': 'Budynek', 'cat.other': 'Inne',
   'am.wifi': 'Szybkie Wi‑Fi', 'am.kitchen': 'Kuchnia', 'am.heating': 'Ogrzewanie', 'am.selfcheckin': 'Samodzielne zameldowanie', 'am.tv': 'Telewizor', 'am.washer': 'Pralka', 'am.workspace': 'Miejsce do pracy', 'am.balcony': 'Balkon', 'am.elevator': 'Winda', 'am.dishwasher': 'Zmywarka', 'am.crib': 'Łóżeczko', 'am.parking': 'Parking', 'am.petfriendly': 'Zwierzęta mile widziane', 'am.ac': 'Klimatyzacja', 'am.coffee': 'Ekspres do kawy', 'am.pool': 'Basen'
 };
 
 const de = {
+  'l.noReviews': 'Noch keine Bewertungen. Seien Sie der erste Gast!', 'sec.all': 'Alle Unterkünfte', 'contact.manager': 'Manager {n} schreiben', 
   'nav.home': 'Start', 'nav.search': 'Suche', 'nav.map': 'Karte', 'nav.favorites': 'Favoriten', 'nav.owners': 'Für Vermieter', 'nav.support': 'Hilfe', 'nav.trips': 'Meine Reisen', 'nav.admin': 'Verwaltung',
   'hero.title': 'Wohnen in Europa und der Ukraine wie zu Hause',
   'hero.sub': 'Wohnungen, Studios und Häuser für Reisen und längere Aufenthalte. Selbst einchecken, klare Preise und Hilfe auf Ukrainisch.',
   'trust.1': 'Geprüfte Gastgeber', 'trust.2': 'Hilfe auf Ukrainisch', 'trust.3': 'Kontaktloser Check-in',
   's.where': 'Wohin', 's.anyCity': 'Beliebige Stadt', 's.anyCountry': 'Alle Länder', 's.checkin': 'Anreise', 's.checkout': 'Abreise', 's.guests': 'Gäste', 's.search': 'Suchen', 's.addDates': 'Daten wählen',
   'sec.popular': 'Beliebte Reiseziele', 'sec.popularSub': 'Städte, in die Ukrainer am häufigsten reisen',
-  'sec.recommended': 'Empfohlen', 'sec.recommendedSub': 'Von Gästen am besten bewertet',
+  'sec.recommended': 'Empfohlen', 'sec.recommendedSub': 'Von unserem Team ausgewählt',
   'sec.budget': 'Günstig', 'sec.budgetSub': 'Die günstigsten Preise pro Nacht',
   'sec.premium': 'Premium Komfort', 'sec.premiumSub': 'Mehr Platz und durchdachtes Interieur',
   'sec.long': 'Für lange Aufenthalte', 'sec.longSub': 'Monatspreis und Rabatte ab 7 Nächten',
@@ -247,7 +252,7 @@ const de = {
   'faq.q2': 'Wie storniere ich?', 'faq.a2': 'Die Stornobedingungen stehen bei jeder Unterkunft. Schreiben Sie dem Support, wir kümmern uns.',
   'faq.q3': 'Welche Zahlungsarten gibt es?', 'faq.a3': 'Apple Pay, Google Pay, Visa und Mastercard sowie Banküberweisung.',
   'faq.q4': 'Kann ich einen Monat oder länger bleiben?', 'faq.a4': 'Ja. Für lange Aufenthalte gibt es einen Monatstarif und Rabatte ab 7 Nächten.',
-  'ftr.about': 'Wohnungen und Häuser zur Miete in Europa und der Ukraine. Für kurze Reisen und ein neues Leben.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Gäste', 'ftr.hosts': 'Gastgeber', 'ftr.rights': 'Alle Rechte vorbehalten.', 'ftr.photos': 'Demo-Fotos: Unsplash', 'ftr.brand': 'Markenauftritt',
+  'ftr.about': 'Wohnungen und Häuser zur Miete in Europa und der Ukraine. Für kurze Reisen und ein neues Leben.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Gäste', 'ftr.hosts': 'Gastgeber', 'ftr.rights': 'Alle Rechte vorbehalten.', 'ftr.photos': 'Fotos: Unsplash', 'ftr.brand': 'Markenauftritt',
   'misc.lang': 'Sprache', 'misc.cur': 'Währung', 'misc.install': 'App installieren', 'misc.back': 'Zurück', 'misc.close': 'Schließen', 'misc.notFound': 'Seite nicht gefunden', 'misc.home': 'Zur Startseite', 'misc.draft': 'Sie sehen unveröffentlichte Änderungen aus der Verwaltung.', 'misc.publish': 'Veröffentlichen', 'misc.of': 'von',
   'cat.all': 'Alle', 'cat.living': 'Wohnzimmer', 'cat.dining': 'Essbereich', 'cat.work': 'Arbeitsplatz', 'cat.bedroom': 'Schlafzimmer', 'cat.kitchen': 'Küche', 'cat.bathroom': 'Badezimmer', 'cat.balcony': 'Balkon', 'cat.exterior': 'Gebäude', 'cat.other': 'Sonstiges',
   'am.wifi': 'Schnelles WLAN', 'am.kitchen': 'Küche', 'am.heating': 'Heizung', 'am.selfcheckin': 'Selbst einchecken', 'am.tv': 'Fernseher', 'am.washer': 'Waschmaschine', 'am.workspace': 'Arbeitsplatz', 'am.balcony': 'Balkon', 'am.elevator': 'Aufzug', 'am.dishwasher': 'Geschirrspüler', 'am.crib': 'Babybett', 'am.parking': 'Parkplatz', 'am.petfriendly': 'Haustiere erlaubt', 'am.ac': 'Klimaanlage', 'am.coffee': 'Kaffeemaschine', 'am.pool': 'Pool'

@@ -334,7 +334,7 @@ function settings(el) {
     <button type="button" class="btn btn-ghost btn-sm" id="addEx">${icon('plus', 'sm')} Услуга</button></div>
   <div class="fieldset"><h3>Контакты поддержки (видны на сайте)</h3><div class="form-grid">
     <div class="field"><label>Email</label><input class="input" name="c_email" value="${esc(s.contacts.email)}"></div><div class="field"><label>Telegram (@ник)</label><input class="input" name="c_telegram" value="${esc(s.contacts.telegram)}"></div>
-    <div class="field"><label>WhatsApp (номер)</label><input class="input" name="c_whatsapp" value="${esc(s.contacts.whatsapp)}"></div><div class="field"><label>Телефон</label><input class="input" name="c_phone" value="${esc(s.contacts.phone)}"></div></div></div>
+    <div class="field"><label>WhatsApp (номер)</label><input class="input" name="c_whatsapp" value="${esc(s.contacts.whatsapp)}"></div><div class="field"><label>Телефон</label><input class="input" name="c_phone" value="${esc(s.contacts.phone)}"></div><div class="field"><label>Имя менеджера (на кнопке Telegram)</label><input class="input" name="c_manager" value="${esc(s.contacts.manager || '')}"></div></div></div>
   <div class="fieldset"><h3>Оплата</h3><p class="small">Сейчас включён <b>тестовый режим</b>: деньги не списываются. Для реальных платежей (Apple Pay, Google Pay, Visa, Mastercard) позже подключим Stripe или WayForPay. Это делается только с вашего разрешения, у них есть комиссия с платежа, но без абонплаты.</p></div>
   <div class="save-bar"><button class="btn btn-primary btn-lg">${icon('check', 'sm')} Сохранить</button></div></form>
 
@@ -351,7 +351,7 @@ function settings(el) {
     s.serviceFeePct = +f.serviceFeePct; s.ownerCommissionPct = +f.ownerCommissionPct;
     for (const k in s.rates) if (k !== 'EUR') s.rates[k] = +f['rate_' + k] || s.rates[k];
     s.extras = s.extras.map((x, i) => ({ ...x, name: { ...x.name, uk: f['ex_name_' + i] || L(x.name) }, price: +f['ex_price_' + i] || 0, per: f['ex_per_' + i] }));
-    s.contacts = { email: f.c_email.trim(), telegram: f.c_telegram.trim(), whatsapp: f.c_whatsapp.trim(), phone: f.c_phone.trim() };
+    s.contacts = { email: f.c_email.trim(), telegram: f.c_telegram.trim().replace('@', ''), whatsapp: f.c_whatsapp.trim(), phone: f.c_phone.trim(), manager: f.c_manager.trim() };
     changed();
   };
   $$('[data-rmex]').forEach(b => b.onclick = () => { s.extras.splice(+b.dataset.rmex, 1); changed(); settings(el); });

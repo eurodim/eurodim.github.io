@@ -334,6 +334,10 @@ p { margin: 0 0 12px; }
 
 /* Toast, banners */
 .toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 999px; font-size: 14px; z-index: 300; box-shadow: var(--shadow-3); animation: up .3s var(--ease); }
+.tg-fab { position: fixed; right: 20px; bottom: 24px; z-index: 80; display: inline-flex; align-items: center; gap: 10px; background: #229ED9; color: #fff; border-radius: 999px; padding: 12px 18px 12px 14px; font-weight: 600; font-size: 15px; box-shadow: 0 10px 30px rgba(34,158,217,.35); transition: transform .2s var(--ease); }
+.tg-fab:hover { transform: translateY(-2px); }
+.tg-fab svg { width: 24px; height: 24px; }
+@media (max-width: 860px) { .tg-fab { bottom: 84px; right: 14px; padding: 12px; } .tg-fab span { display: none; } body.has-mbook .tg-fab { bottom: 92px; } }
 .draft-bar { background: var(--accent-soft); border-bottom: 1px solid #F3E2B6; font-size: 14px; }
 .draft-bar .wrap { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding-top: 8px; padding-bottom: 8px; }
 .empty { text-align: center; padding: 60px 20px; color: var(--muted); }

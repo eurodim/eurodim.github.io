@@ -83,16 +83,34 @@ function chrome() {
       <div><a class="logo" href="#/"><img src="brand/logo-mark.svg" alt="" width="30" height="30"><span>Euro<b>Dim</b></span></a><p style="margin-top:12px;max-width:34ch">${t('ftr.about')}</p></div>
       <div><h4>${t('ftr.guests')}</h4><a href="#/search">${t('nav.search')}</a><a href="#/favorites">${t('nav.favorites')}</a><a href="#/trips">${t('nav.trips')}</a><a href="#/support">${t('nav.support')}</a></div>
       <div><h4>${t('ftr.hosts')}</h4><a href="#/owners">${t('nav.owners')}</a><a href="#/admin">${t('nav.admin')}</a><a href="brand/">${t('ftr.brand')}</a></div>
-      <div><h4>${t('misc.lang')}</h4>${LANGS.map(l => `<a href="#" data-lang="${l.code}">${l.label}</a>`).join('')}</div>
+      <div><h4>${t('nav.support')}</h4>${contactLinks()}<h4 style="margin-top:14px">${t('misc.lang')}</h4>${LANGS.map(l => `<a href="#" data-lang="${l.code}">${l.label}</a>`).join('')}</div>
     </div>
     <p class="xs muted" style="margin-top:28px">© ${year} EuroDim. ${t('ftr.rights')} ${t('ftr.photos')}. <span id="installBox"></span></p>
   </div>`;
   $$('#ftr [data-lang]').forEach(a => a.onclick = e => { e.preventDefault(); S.prefs.lang = a.dataset.lang; S.savePrefs(); setLang(a.dataset.lang); route(); });
+  tgFab();
   if (deferredInstall && $('#installBox')) { $('#installBox').innerHTML = `<button class="btn btn-sm btn-ghost">${t('misc.install')}</button>`; $('#installBox button').onclick = () => deferredInstall.prompt(); }
 }
 let deferredInstall = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; chrome(); });
 addEventListener('scroll', () => $('#hdr').classList.toggle('scrolled', scrollY > 8), { passive: true });
+
+function contactLinks() {
+  const c = S.cat().settings.contacts || {};
+  return [c.telegram && `<a target="_blank" rel="noopener" href="https://t.me/${esc(c.telegram.replace('@', ''))}">Telegram: @${esc(c.telegram.replace('@', ''))}${c.manager ? ` (${esc(c.manager)})` : ''}</a>`,
+    c.email && `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`,
+    c.whatsapp && `<a target="_blank" rel="noopener" href="https://wa.me/${esc(c.whatsapp.replace(/\D/g, ''))}">WhatsApp</a>`,
+    c.phone && `<a href="tel:${esc(c.phone)}">${esc(c.phone)}</a>`].filter(Boolean).join('');
+}
+function tgFab() {
+  const c = S.cat().settings.contacts || {}; let el = $('#tgFab');
+  const show = c.telegram && parse().parts[0] !== 'admin';
+  if (!show) { if (el) el.remove(); return; }
+  if (!el) { el = document.createElement('a'); el.id = 'tgFab'; el.className = 'tg-fab'; el.target = '_blank'; el.rel = 'noopener'; document.body.appendChild(el); }
+  el.href = `https://t.me/${c.telegram.replace('@', '')}`;
+  el.setAttribute('aria-label', t('contact.manager', { n: c.manager || '' }));
+  el.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg><span>${t('contact.manager', { n: esc(c.manager || '') })}</span>`;
+}
 
 /* ---------- Components ---------- */
 function card(l) {
@@ -103,13 +121,12 @@ function card(l) {
     <div class="ph">
       <img src="${img(ph[0]?.url, 640, 540)}" srcset="${srcset(ph[0]?.url, [400, 640, 900])}" sizes="(max-width:600px) 80vw, 320px" alt="${esc(L(l.title))}" loading="lazy" decoding="async">
       ${l.longTerm ? `<span class="tag">${t('f.long')}</span>` : ''}
-      ${l.demo ? `<span class="tag demo">${t('card.demo')}</span>` : ''}
       <button class="fav ${fav ? 'on' : ''}" data-fav="${l.id}" aria-label="${t('l.save')}">${icon('heart')}</button>
       ${ph.length > 1 ? `<button class="nav-ph l" data-step="-1" aria-label="prev">${icon('chevL', 'sm')}</button><button class="nav-ph r" data-step="1" aria-label="next">${icon('chevR', 'sm')}</button>
       <div class="dots">${ph.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>` : ''}
     </div>
     <div class="meta">
-      <div class="row1"><span>${esc(cityName(l.city))}, ${esc(countryName(l.country))}</span><span class="rating">${icon('star', 'sm')} ${l.rating ? l.rating.toFixed(2) : ''}</span></div>
+      <div class="row1"><span>${esc(cityName(l.city))}, ${esc(countryName(l.country))}</span>${l.rating ? `<span class="rating">${icon('star', 'sm')} ${l.rating.toFixed(2)}</span>` : `<span class="rating muted">${t('card.new')}</span>`}</div>
       <div class="t">${esc(L(l.title))}</div>
       <div class="facts">${t('type.' + l.type)} · ${l.area} м² · ${t('card.guests', { n: l.guests })}</div>
       <div class="price">${price}${l.longTerm && l.priceMonth ? `<div class="muted xs">${fmt(l.priceMonth)} ${t('card.month')}</div>` : ''}</div>
@@ -174,13 +191,8 @@ async function mapWith(el, items, { zoom, center } = {}) {
 function home() {
   setMeta(null, t('hero.sub'));
   const all = S.listings();
-  const rec = [...all].sort((a, b) => b.rating - a.rating).slice(0, 8);
-  const budget = all.filter(l => l.priceNight <= 55).sort((a, b) => a.priceNight - b.priceNight);
-  const prem = all.filter(l => l.tier === 'comfort' || l.priceNight >= 110).sort((a, b) => b.priceNight - a.priceNight);
-  const long = all.filter(l => l.longTerm);
-  const cityCounts = {}; all.forEach(l => cityCounts[l.city] = (cityCounts[l.city] || 0) + 1);
-  const cities = S.countries().flatMap(c => c.cities.filter(x => x.active !== false && cityCounts[x.id]).map(x => ({ ...x, country: c.code, flag: c.flag, n: cityCounts[x.id] })))
-    .sort((a, b) => (b.photo ? 1 : 0) - (a.photo ? 1 : 0) || b.n - a.n).slice(0, 12);
+  const seenC = new Set(); const rec = all.filter(l => !seenC.has(l.country) && seenC.add(l.country)).slice(0, 10);
+  const long = all.filter(l => l.longTerm).slice(0, 14);
   app.innerHTML = `
   <section class="hero"><div class="wrap">
     <div class="hero-row">
@@ -190,16 +202,13 @@ function home() {
     ${searchBar()}
     <div class="chips" style="margin-top:18px">${S.countries().map(c => `<a class="chip" href="#/search?country=${c.code}">${c.flag} ${esc(L(c.name))}</a>`).join('')}</div>
   </div></section>
-  ${rail(t('sec.recommended'), t('sec.recommendedSub'), rec, '#/search?sort=rating')}
-  <section class="section"><div class="wrap">
-    <div class="sec-head reveal"><div><h2>${t('sec.popular')}</h2><p>${t('sec.popularSub')}</p></div></div>
-    <div class="cities">${cities.map(c => `<a class="city reveal ${c.photo ? '' : 'noimg'}" href="#/search?city=${c.id}&country=${c.country}">
-      ${c.photo ? `<img src="${img(c.photo, 420, 440)}" alt="" loading="lazy">` : `<span class="mono">${c.flag}</span>`}
-      <div><b>${esc(L(c.name))}</b><span>${t('sec.objects', { n: c.n })}</span></div></a>`).join('')}</div>
-  </div></section>
-  ${rail(t('sec.budget'), t('sec.budgetSub'), budget, '#/search?sort=priceAsc&max=55')}
-  ${rail(t('sec.premium'), t('sec.premiumSub'), prem, '#/search?sort=priceDesc')}
+  ${rail(t('sec.recommended'), t('sec.recommendedSub'), rec, '#/search')}
   ${rail(t('sec.long'), t('sec.longSub'), long, '#/search?long=1')}
+  <section class="section"><div class="wrap">
+    <div class="sec-head reveal"><div><h2>${t('sec.all')}</h2><p>${t('sec.objects', { n: all.length })}</p></div><a class="btn btn-text" href="#/search">${t('sec.seeAll')} ${icon('chevR', 'sm')}</a></div>
+    <div class="grid">${all.slice(0, 12).map(card).join('')}</div>
+    <p style="text-align:center;margin-top:22px"><a class="btn btn-ghost btn-lg" href="#/search">${t('sec.seeAll')} (${all.length})</a></p>
+  </div></section>
   <section class="section"><div class="wrap">
     <div class="sec-head reveal"><div><h2>${t('sec.map')}</h2><p>${t('sec.mapSub')}</p></div><a class="btn btn-text" href="#/search?view=map">${t('r.map')} ${icon('chevR', 'sm')}</a></div>
     <div class="map reveal" id="homeMap"></div>
@@ -214,7 +223,7 @@ function home() {
     <div class="panel support-cta reveal">
       <div class="avatar" style="background:#fff;margin-bottom:14px">${icon('chat')}</div>
       <h2>${t('support.title')}</h2><p style="margin-top:10px">${t('support.text')}</p>
-      <a class="btn btn-primary" href="#/support" style="margin-top:8px">${t('support.cta')}</a>
+      <div class="send-row" style="margin-top:8px">${S.cat().settings.contacts?.telegram ? `<a class="btn btn-primary" target="_blank" rel="noopener" href="https://t.me/${esc(S.cat().settings.contacts.telegram.replace('@', ''))}">${icon('send', 'sm')} ${t('contact.manager', { n: esc(S.cat().settings.contacts.manager || '') })}</a>` : ''}${S.cat().settings.contacts?.email ? `<a class="btn btn-ghost" href="mailto:${esc(S.cat().settings.contacts.email)}">${icon('mail', 'sm')} ${esc(S.cat().settings.contacts.email)}</a>` : ''}</div>
     </div>
   </div></section>`;
   bindSearch(); bindCards(app);
@@ -233,7 +242,7 @@ function search(q) {
   if (q.g) items = items.filter(l => l.guests >= +q.g);
   if (q.in && q.out) items = items.filter(l => S.isAvailable(l, q.in, q.out));
   const sort = q.sort || 'rec';
-  const sorters = { rec: (a, b) => (b.rating * 10 - b.priceNight / 50) - (a.rating * 10 - a.priceNight / 50), priceAsc: (a, b) => a.priceNight - b.priceNight, priceDesc: (a, b) => b.priceNight - a.priceNight, rating: (a, b) => b.rating - a.rating };
+  const sorters = { rec: (a, b) => a.id.localeCompare(b.id), priceAsc: (a, b) => a.priceNight - b.priceNight, priceDesc: (a, b) => b.priceNight - a.priceNight, rating: (a, b) => (b.rating || 0) - (a.rating || 0) };
   items.sort(sorters[sort] || sorters.rec);
   const where = q.city ? cityName(q.city) : q.country ? countryName(q.country) : t('s.anyCountry');
   setMeta(`${t('r.title')}: ${where}`, `${t('r.title')} ${where}. ${t('hero.sub')}`);
@@ -245,7 +254,7 @@ function search(q) {
         <a class="chip ${q.long ? 'on' : ''}" href="${link({ long: q.long ? '' : '1' })}">${icon('calendar', 'sm')} ${t('f.long')}</a></div>
       <span class="grow"></span>
       <select class="pill-select" id="maxSel" aria-label="${t('f.price')}"><option value="">${t('f.price')}</option>${[40, 55, 80, 100, 150].map(v => `<option value="${v}" ${+q.max === v ? 'selected' : ''}>≤ ${fmt(v)}</option>`).join('')}</select>
-      <select class="pill-select" id="sortSel" aria-label="${t('f.sort')}">${['rec', 'priceAsc', 'priceDesc', 'rating'].map(s => `<option value="${s}" ${sort === s ? 'selected' : ''}>${t('sort.' + s)}</option>`).join('')}</select>
+      <select class="pill-select" id="sortSel" aria-label="${t('f.sort')}">${['rec', 'priceAsc', 'priceDesc'].map(s => `<option value="${s}" ${sort === s ? 'selected' : ''}>${t('sort.' + s)}</option>`).join('')}</select>
       <a class="btn btn-sm btn-ghost" href="${link({ view: view === 'map' ? 'list' : 'map' })}">${icon(view === 'map' ? 'list' : 'map', 'sm')} ${t(view === 'map' ? 'r.list' : 'r.map')}</a>
     </div>
     <h1 style="font-size:24px;margin-bottom:16px">${esc(where)} <span class="muted" style="font-weight:500">· ${t('r.count', { n: items.length })}</span></h1>
@@ -281,14 +290,13 @@ function listingPage(id, q) {
   app.innerHTML = `<div class="wrap">
     <div class="l-head">
       <div><h1>${esc(title)}</h1>
-        <div class="l-sub"><span>${icon('star', 'sm')} ${l.rating?.toFixed(2)} · ${l.reviews?.length || 0} ${t('l.reviews').toLowerCase()}</span><span>${icon('pin', 'sm')} ${esc(L(city?.name))}, ${esc(countryName(l.country))}</span><span>${t('l.center', { d: l.distanceCenter })}</span></div></div>
+        <div class="l-sub">${l.rating ? `<span>${icon('star', 'sm')} ${l.rating.toFixed(2)} · ${l.reviews?.length || 0} ${t('l.reviews').toLowerCase()}</span>` : `<span>${icon('spark', 'sm')} ${t('card.new')}</span>`}<span>${icon('pin', 'sm')} ${esc(L(city?.name))}, ${esc(countryName(l.country))}</span><span>${t('l.center', { d: l.distanceCenter })}</span></div></div>
       <div class="row"><button class="btn btn-ghost btn-sm" id="shareBtn">${icon('share', 'sm')} ${t('l.share')}</button><button class="btn btn-ghost btn-sm fav ${fav ? 'on' : ''}" id="favBtn">${icon('heart', 'sm')} <span>${t(fav ? 'l.saved' : 'l.save')}</span></button></div>
     </div>
     <div class="gallery">${ph.slice(0, 5).map((p, i) => `<button class="g${i}" data-open="${i}" aria-label="${t('cat.' + p.cat)}"><img src="${img(p.url, i ? 600 : 1200, i ? 440 : 900)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} alt="${esc(t('cat.' + p.cat))}"></button>`).join('')}
       <button class="btn btn-sm btn-ghost all" data-open="0">${icon('grid', 'sm')} ${t('l.all')} (${ph.length})</button></div>
     <div class="l-body">
       <div>
-        ${l.demo ? `<div class="demo-note" style="margin-bottom:22px">${icon('info', 'sm')} <span>${t('l.demo')}</span></div>` : ''}
         <div class="l-block"><div class="facts-row">
           <div class="fact"><b>${l.area} м²</b><span>${t('l.area')}</span></div>
           <div class="fact"><b>${l.rooms}</b><span>${t('l.rooms')}</span></div>
@@ -308,8 +316,8 @@ function listingPage(id, q) {
           <a class="btn btn-ghost btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lng}">${icon('map', 'sm')} ${t('l.maps')}</a></div>
         <div class="l-block"><h2>${t('l.rules')}</h2>
           <dl class="kv"><dt>${t('l.in')}</dt><dd>${esc(l.checkIn)}</dd><dt>${t('l.out')}</dt><dd>${esc(l.checkOut)}</dd><dt>${t('l.minN', { n: l.minNights || 1 })}</dt><dd>${esc(L(l.rules))}</dd><dt>${t('l.cancel')}</dt><dd>${t('cancel.' + (l.cancellation || 'flexible'))}</dd></dl></div>
-        <div class="l-block" style="border:0"><h2>${icon('star')} ${l.rating?.toFixed(2)} · ${t('l.reviews')}</h2>
-          <div class="reviews">${(l.reviews || []).map(r => `<div class="review"><div class="who"><div class="avatar">${esc(r.name[0])}</div><div><b>${esc(r.name)}</b><div class="xs muted">${dateFmt(r.date, { month: 'long', year: 'numeric' })}${r.demo ? ` · ${t('l.demoReview')}` : ''}</div></div></div><p style="margin:0">${esc(r.text)}</p></div>`).join('')}</div></div>
+        <div class="l-block" style="border:0"><h2>${l.rating ? `${icon('star')} ${l.rating.toFixed(2)} · ` : ''}${t('l.reviews')}</h2>
+          ${(l.reviews || []).length ? '' : `<p class="muted">${t('l.noReviews')}</p>`}<div class="reviews">${(l.reviews || []).map(r => `<div class="review"><div class="who"><div class="avatar">${esc(r.name[0])}</div><div><b>${esc(r.name)}</b><div class="xs muted">${dateFmt(r.date, { month: 'long', year: 'numeric' })}</div></div></div><p style="margin:0">${esc(r.text)}</p></div>`).join('')}</div></div>
       </div>
       <aside><div class="bookbox" id="bookbox"></div></aside>
     </div></div>
@@ -342,7 +350,7 @@ function listingPage(id, q) {
         <div><span>${t('p.service')}</span><span>${fmt(qt.fee)}</span></div>
         <div class="tot"><span>${t('p.total')}</span><span>${fmt2(qt.total)}</span></div></div>` : `<p class="small ${qt.error && qt.error !== 'p.select' ? 'warn' : 'muted'}" style="margin:12px 0 0">${t(qt.error || 'p.select', { n: qt.min })}</p>`}
       <button class="btn btn-primary btn-block btn-lg" id="bGo" style="margin-top:16px" ${qt.ok ? '' : 'disabled'}>${t('l.book')}</button>
-      <p class="xs muted" style="text-align:center;margin:10px 0 0">${l.demo ? t('b.test') : t('cancel.' + (l.cancellation || 'flexible'))}</p>`;
+      <p class="xs muted" style="text-align:center;margin:10px 0 0">${t('cancel.' + (l.cancellation || 'flexible'))}</p>`;
     $('#mbook').innerHTML = `<div><b>${qt.ok ? fmt2(qt.total) : fmt2(l.priceNight)}</b> <span class="muted small">${qt.ok ? t('p.total').toLowerCase() : t('card.night')}</span>${qt.ok ? `<div class="xs muted">${dateFmt(st.in)} · ${dateFmt(st.out)}</div>` : ''}</div>
       <button class="btn btn-primary" id="mGo">${qt.ok ? t('l.book') : t('s.addDates')}</button>`;
     $('#bIn').onchange = e => { st.in = e.target.value; if (st.out && st.out <= st.in) st.out = ''; drawBox(); drawCal(); };
@@ -404,7 +412,7 @@ function bookPage(id, q) {
       <div class="steps">${['b.s1', 'b.s2', 'b.s3'].map((k, i) => `<div class="step ${st.step === i + 1 ? 'on' : st.step > i + 1 ? 'done' : ''}"><i>${st.step > i + 1 ? '✓' : i + 1}</i>${t(k)}</div>`).join('')}</div>
       <div class="bk"><div class="panel" id="bkMain"></div>
       <aside class="panel" style="padding:22px">
-        <div class="mini"><img src="${img(cover(l), 240, 200)}" alt=""><div><b>${esc(L(l.title))}</b><div class="small muted">${esc(cityName(l.city))} · ${icon('star', 'sm')} ${l.rating?.toFixed(2)}</div></div></div>
+        <div class="mini"><img src="${img(cover(l), 240, 200)}" alt=""><div><b>${esc(L(l.title))}</b><div class="small muted">${esc(cityName(l.city))}, ${esc(countryName(l.country))}</div></div></div>
         <dl class="kv" style="grid-template-columns:110px 1fr;margin:16px 0"><dt>${t('b.dates')}</dt><dd>${dateFmt(q.in)} · ${dateFmt(q.out, { day: 'numeric', month: 'short', year: 'numeric' })}</dd><dt>${t('b.guests')}</dt><dd>${q.g || 1}</dd></dl>
         <div class="breakdown">
           <div><span>${qt.monthly ? t('p.month') + ` (${qt.nights})` : t('p.nights', { p: fmt(l.priceNight), n: qt.nights })}</span><span>${fmt(qt.base)}</span></div>
@@ -529,7 +537,7 @@ function owners() {
 function support() {
   setMeta(t('sup.title'), t('sup.lead'));
   const c = S.cat().settings.contacts;
-  const ch = [c.telegram && `<a class="btn btn-ghost" target="_blank" rel="noopener" href="https://t.me/${esc(c.telegram.replace('@', ''))}">${icon('send', 'sm')} Telegram</a>`,
+  const ch = [c.telegram && `<a class="btn btn-primary" target="_blank" rel="noopener" href="https://t.me/${esc(c.telegram.replace('@', ''))}">${icon('send', 'sm')} ${t('contact.manager', { n: esc(c.manager || '') })}</a>`,
     c.whatsapp && `<a class="btn btn-ghost" target="_blank" rel="noopener" href="https://wa.me/${esc(c.whatsapp.replace(/\D/g, ''))}">${icon('chat', 'sm')} WhatsApp</a>`,
     c.email && `<a class="btn btn-ghost" href="mailto:${esc(c.email)}">${icon('mail', 'sm')} ${esc(c.email)}</a>`,
     c.phone && `<a class="btn btn-ghost" href="tel:${esc(c.phone)}">${icon('phone', 'sm')} ${esc(c.phone)}</a>`].filter(Boolean);
