@@ -151,6 +151,8 @@ p { margin: 0 0 12px; }
 .card .facts { color: var(--muted); font-size: 13.5px; }
 .card .price { margin-top: 6px; font-size: 15px; }
 .card .price b { font-weight: 650; }
+.eur { color: var(--muted); font-weight: 500; font-size: .82em; margin-left: 4px; white-space: nowrap; }
+.eur::before { content: "≈ "; }
 
 /* City tiles */
 .cities { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }

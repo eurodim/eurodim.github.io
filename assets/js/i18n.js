@@ -2,12 +2,11 @@
 export const LANGS = [
   { code: 'uk', label: 'Українська', short: 'UA' },
   { code: 'en', label: 'English', short: 'EN' },
-  { code: 'ru', label: 'Русский', short: 'RU' },
   { code: 'cs', label: 'Čeština', short: 'CZ' },
   { code: 'pl', label: 'Polski', short: 'PL' },
   { code: 'de', label: 'Deutsch', short: 'DE' }
 ];
-export const LOCALE = { uk: 'uk-UA', en: 'en-GB', ru: 'ru-RU', cs: 'cs-CZ', pl: 'pl-PL', de: 'de-DE' };
+export const LOCALE = { uk: 'uk-UA', en: 'en-GB', cs: 'cs-CZ', pl: 'pl-PL', de: 'de-DE' };
 
 const uk = {
   'nav.home': 'Головна', 'nav.search': 'Пошук', 'nav.map': 'Карта', 'nav.favorites': 'Обране', 'nav.owners': 'Власникам', 'nav.support': 'Підтримка', 'nav.trips': 'Мої поїздки', 'nav.admin': 'Адмінка',
@@ -17,7 +16,7 @@ const uk = {
   's.where': 'Куди', 's.anyCity': 'Будь-яке місто', 's.anyCountry': 'Усі країни', 's.checkin': 'Заїзд', 's.checkout': 'Виїзд', 's.guests': 'Гості', 's.search': 'Шукати', 's.addDates': 'Додати дати',
   'sec.popular': 'Популярні напрямки', 'sec.popularSub': 'Міста, куди найчастіше їдуть українці',
   'sec.recommended': 'Рекомендуємо', 'sec.recommendedSub': 'Найкращі оцінки гостей',
-  'sec.budget': 'Недорого', 'sec.budgetSub': 'Зручні варіанти до 55 € за ніч',
+  'sec.budget': 'Недорого', 'sec.budgetSub': 'Найдоступніші ціни за ніч',
   'sec.premium': 'Преміум комфорт', 'sec.premiumSub': 'Більше простору та продуманий інтер\'єр',
   'sec.long': 'Для довгого проживання', 'sec.longSub': 'Місячна ціна та знижки від 7 ночей',
   'sec.map': 'Житло на карті', 'sec.mapSub': 'Оберіть район і подивіться ціни',
@@ -26,7 +25,7 @@ const uk = {
   'type.all': 'Усі', 'type.studio': 'Студія', 'type.apartment': 'Квартира', 'type.house': 'Будинок',
   'owners.title': 'Здаєте житло в Європі чи Україні?', 'owners.text': 'Додайте квартиру на EuroDim і отримуйте бронювання від гостей, які шукають житло українською. Ми допоможемо з фото, описом і заселенням.',
   'owners.cta': 'Стати господарем',
-  'support.title': 'Підтримка поруч', 'support.text': 'Відповімо українською, англійською або російською. Допоможемо з бронюванням, заселенням і будь-якими питаннями під час поїздки.', 'support.cta': 'Звернутися в підтримку',
+  'support.title': 'Підтримка поруч', 'support.text': 'Відповімо українською або англійською. Допоможемо з бронюванням, заселенням і будь-якими питаннями під час поїздки.', 'support.cta': 'Звернутися в підтримку',
   'fav.title': 'Обране', 'fav.empty': 'Тут з\'являться житла, які ви збережете. Натисніть сердечко на картці.',
   'r.title': 'Житло', 'r.count': '{n} варіантів', 'f.type': 'Тип', 'f.price': 'Ціна до, €', 'f.sort': 'Сортування', 'f.long': 'Довге проживання', 'f.reset': 'Скинути',
   'sort.rec': 'Рекомендовані', 'sort.priceAsc': 'Спочатку дешевші', 'sort.priceDesc': 'Спочатку дорожчі', 'sort.rating': 'За рейтингом',
@@ -66,7 +65,7 @@ const en = {
   's.where': 'Where', 's.anyCity': 'Any city', 's.anyCountry': 'All countries', 's.checkin': 'Check-in', 's.checkout': 'Check-out', 's.guests': 'Guests', 's.search': 'Search', 's.addDates': 'Add dates',
   'sec.popular': 'Popular destinations', 'sec.popularSub': 'Cities Ukrainians travel to most',
   'sec.recommended': 'Recommended', 'sec.recommendedSub': 'Top rated by guests',
-  'sec.budget': 'Great value', 'sec.budgetSub': 'Comfortable options under 55 € a night',
+  'sec.budget': 'Great value', 'sec.budgetSub': 'The most affordable nightly prices',
   'sec.premium': 'Premium comfort', 'sec.premiumSub': 'More space and thoughtful interiors',
   'sec.long': 'For long stays', 'sec.longSub': 'Monthly rates and discounts from 7 nights',
   'sec.map': 'Homes on the map', 'sec.mapSub': 'Pick an area and compare prices',
@@ -75,7 +74,7 @@ const en = {
   'type.all': 'All', 'type.studio': 'Studio', 'type.apartment': 'Apartment', 'type.house': 'House',
   'owners.title': 'Renting out a home in Europe or Ukraine?', 'owners.text': 'List your property on EuroDim and get bookings from guests searching in Ukrainian. We help with photos, the description and check-in.',
   'owners.cta': 'Become a host',
-  'support.title': 'Support that is close', 'support.text': 'We reply in Ukrainian, English or Russian and help with bookings, check-in and anything during your stay.', 'support.cta': 'Contact support',
+  'support.title': 'Support that is close', 'support.text': 'We reply in Ukrainian or English and help with bookings, check-in and anything during your stay.', 'support.cta': 'Contact support',
   'fav.title': 'Saved', 'fav.empty': 'Homes you save will appear here. Tap the heart on a card.',
   'r.title': 'Homes', 'r.count': '{n} options', 'f.type': 'Type', 'f.price': 'Max price, €', 'f.sort': 'Sort', 'f.long': 'Long stay', 'f.reset': 'Reset',
   'sort.rec': 'Recommended', 'sort.priceAsc': 'Price: low to high', 'sort.priceDesc': 'Price: high to low', 'sort.rating': 'Rating',
@@ -107,55 +106,6 @@ const en = {
   'am.wifi': 'Fast Wi‑Fi', 'am.kitchen': 'Kitchen', 'am.heating': 'Heating', 'am.selfcheckin': 'Self check-in', 'am.tv': 'TV', 'am.washer': 'Washing machine', 'am.workspace': 'Workspace', 'am.balcony': 'Balcony', 'am.elevator': 'Lift', 'am.dishwasher': 'Dishwasher', 'am.crib': 'Baby cot', 'am.parking': 'Parking', 'am.petfriendly': 'Pets allowed', 'am.ac': 'Air conditioning', 'am.coffee': 'Coffee machine', 'am.pool': 'Pool'
 };
 
-const ru = {
-  'nav.home': 'Главная', 'nav.search': 'Поиск', 'nav.map': 'Карта', 'nav.favorites': 'Избранное', 'nav.owners': 'Собственникам', 'nav.support': 'Поддержка', 'nav.trips': 'Мои поездки', 'nav.admin': 'Админка',
-  'hero.title': 'Жильё в Европе и Украине, как дома',
-  'hero.sub': 'Квартиры, студии и дома для поездок и долгого проживания. Самостоятельное заселение, понятные цены, поддержка на украинском и русском.',
-  'trust.1': 'Проверенные хозяева', 'trust.2': 'Поддержка на родном языке', 'trust.3': 'Заселение без встречи',
-  's.where': 'Куда', 's.anyCity': 'Любой город', 's.anyCountry': 'Все страны', 's.checkin': 'Заезд', 's.checkout': 'Выезд', 's.guests': 'Гости', 's.search': 'Найти', 's.addDates': 'Добавить даты',
-  'sec.popular': 'Популярные направления', 'sec.popularSub': 'Города, куда чаще всего едут украинцы',
-  'sec.recommended': 'Рекомендуем', 'sec.recommendedSub': 'Лучшие оценки гостей',
-  'sec.budget': 'Недорого', 'sec.budgetSub': 'Удобные варианты до 55 € за ночь',
-  'sec.premium': 'Премиум комфорт', 'sec.premiumSub': 'Больше пространства и продуманный интерьер',
-  'sec.long': 'Для долгого проживания', 'sec.longSub': 'Месячная цена и скидки от 7 ночей',
-  'sec.map': 'Жильё на карте', 'sec.mapSub': 'Выберите район и посмотрите цены',
-  'sec.seeAll': 'Смотреть все', 'sec.objects': '{n} объектов',
-  'card.night': 'за ночь', 'card.month': 'за месяц', 'card.demo': 'Демо', 'card.guests': 'до {n} гостей', 'card.rooms': '{n} комн.', 'card.new': 'Новинка',
-  'type.all': 'Все', 'type.studio': 'Студия', 'type.apartment': 'Квартира', 'type.house': 'Дом',
-  'owners.title': 'Сдаёте жильё в Европе или Украине?', 'owners.text': 'Добавьте квартиру на EuroDim и получайте бронирования от гостей, которые ищут жильё на родном языке. Поможем с фото, описанием и заселением.',
-  'owners.cta': 'Стать хозяином',
-  'support.title': 'Поддержка рядом', 'support.text': 'Ответим на украинском, английском или русском. Поможем с бронированием, заселением и любыми вопросами во время поездки.', 'support.cta': 'Написать в поддержку',
-  'fav.title': 'Избранное', 'fav.empty': 'Здесь появится жильё, которое вы сохраните. Нажмите сердечко на карточке.',
-  'r.title': 'Жильё', 'r.count': '{n} вариантов', 'f.type': 'Тип', 'f.price': 'Цена до, €', 'f.sort': 'Сортировка', 'f.long': 'Долгое проживание', 'f.reset': 'Сбросить',
-  'sort.rec': 'Рекомендуемые', 'sort.priceAsc': 'Сначала дешевле', 'sort.priceDesc': 'Сначала дороже', 'sort.rating': 'По рейтингу',
-  'r.map': 'Карта', 'r.list': 'Список', 'r.none': 'Ничего не найдено. Попробуйте другой город или фильтры.',
-  'l.all': 'Все фото', 'l.video': 'Видеообзор', 'l.noVideo': 'Видеообзор появится в ближайшее время.', 'l.about': 'О жилье', 'l.amen': 'Удобства', 'l.cal': 'Календарь доступности', 'l.loc': 'Расположение', 'l.maps': 'Открыть в Google Maps',
-  'l.center': '{d} км до центра', 'l.rules': 'Правила проживания', 'l.in': 'Заселение с', 'l.out': 'Выселение до', 'l.cancel': 'Условия отмены',
-  'cancel.flexible': 'Бесплатная отмена за 24 часа до заезда.', 'cancel.moderate': 'Бесплатная отмена за 5 дней до заезда. Позже возвращаем 50%.', 'cancel.strict': 'Возврат 50% при отмене за 14 дней до заезда.',
-  'l.reviews': 'Отзывы', 'l.demoReview': 'пример отзыва', 'l.share': 'Поделиться', 'l.save': 'Сохранить', 'l.saved': 'Сохранено', 'l.copied': 'Ссылка скопирована',
-  'l.book': 'Забронировать', 'l.demo': 'Это демо-объект для показа сайта. Бронирование работает в тестовом режиме, деньги не списываются.',
-  'l.area': 'Площадь', 'l.bedrooms': 'Спальни', 'l.guests': 'Гости', 'l.rooms': 'Комнаты', 'l.free': 'Свободно', 'l.busy': 'Занято', 'l.addressAfter': 'Точный адрес отправляется после подтверждения бронирования.', 'l.minN': 'Минимум {n} ночи', 'l.selfCheckin': 'Самостоятельное заселение через шкафчик с ключами',
-  'p.nights': '{p} × {n} ноч.', 'p.month': 'Месячный тариф', 'p.disc': 'Скидка', 'p.promo': 'Акция', 'p.clean': 'Уборка', 'p.service': 'Сервисный сбор', 'p.extras': 'Доп. услуги', 'p.total': 'Итого', 'p.select': 'Выберите даты, чтобы увидеть точную цену', 'p.taken': 'На эти даты жильё уже занято', 'p.min': 'Минимальный срок: {n} ночи', 'p.nonights': 'Дата выезда должна быть позже даты заезда',
-  'b.title': 'Бронирование', 'b.s1': 'Ваши данные', 'b.s2': 'Оплата', 'b.s3': 'Подтверждение', 'b.name': 'Имя и фамилия', 'b.email': 'Email', 'b.phone': 'Телефон', 'b.msgr': 'Куда отправить инструкции', 'b.comment': 'Сообщение хозяину', 'b.next': 'Продолжить', 'b.back': 'Назад',
-  'b.pay': 'Оплатить {s}', 'b.test': 'Тестовый режим. Реальная оплата не списывается.', 'b.method': 'Способ оплаты', 'pm.apple': 'Apple Pay', 'pm.google': 'Google Pay', 'pm.card': 'Карта Visa или Mastercard', 'pm.bank': 'Банковский перевод', 'b.card': 'Номер карты', 'b.exp': 'Срок', 'b.cvc': 'CVC',
-  'b.bankNote': 'Реквизиты для перевода придут на email. Бронь держится 24 часа.',
-  'b.ok': 'Бронирование подтверждено', 'b.okSub': 'Мы отправили подтверждение на {e}', 'b.code': 'Номер бронирования', 'b.addr': 'Точный адрес', 'b.instr': 'Инструкция по заселению', 'b.pin': 'PIN-код от шкафчика с ключами', 'b.pinLater': 'PIN-код будет доступен за 24 часа до заселения здесь и в мессенджере.', 'b.pinTest': 'Показать тестовый PIN',
-  'b.send': 'Отправить инструкции себе', 'b.trips': 'Мои поездки', 'b.agree': 'Я согласен с правилами проживания и условиями отмены', 'b.req': 'Заполните обязательные поля', 'b.conflict': 'Эти даты только что забронировали. Выберите другие.', 'b.guests': 'Гостей', 'b.dates': 'Даты', 'b.paid': 'Оплачено', 'b.pending': 'Ожидает оплату', 'b.steps': 'Что дальше', 'b.st1': 'Получите точный адрес и маршрут', 'b.st2': 'За сутки до заезда придёт PIN-код', 'b.st3': 'Возьмите ключ из шкафчика и заселяйтесь',
-  'trips.empty': 'У вас пока нет бронирований.',
-  'o.title': 'Сдавайте жильё с EuroDim', 'o.lead': 'Мы помогаем собственникам в Европе и Украине находить аккуратных гостей. Вы решаете, когда и за сколько сдавать, остальное берём на себя.',
-  'o.b1': 'Прозрачная комиссия без абонплаты', 'o.b2': 'Фото, описание и перевод объявления', 'o.b3': 'Самостоятельное заселение через шкафчик', 'o.b4': 'Выплаты каждый месяц на счёт',
-  'o.form': 'Оставить заявку', 'o.city': 'Город', 'o.count': 'Сколько у вас объектов', 'o.send': 'Отправить заявку', 'o.thanks': 'Спасибо! Мы свяжемся с вами в ближайшее время.', 'o.how': 'Как это работает', 'o.h1': 'Оставляете заявку', 'o.h2': 'Мы готовим объявление', 'o.h3': 'Получаете бронирования',
-  'sup.title': 'Служба поддержки', 'sup.lead': 'Мы на связи каждый день. Напишите нам, и мы поможем.', 'sup.faq': 'Частые вопросы', 'sup.write': 'Написать нам', 'sup.msg': 'Сообщение', 'sup.sendBtn': 'Отправить', 'sup.sent': 'Сообщение сохранено. Мы ответим в ближайшее время.', 'sup.soon': 'Контакты поддержки появятся в ближайшее время',
-  'faq.q1': 'Как получить ключи?', 'faq.a1': 'После оплаты вы получите точный адрес и инструкцию. За 24 часа до заезда придёт PIN-код от шкафчика с ключами. Встречаться с хозяином не нужно.',
-  'faq.q2': 'Как отменить бронирование?', 'faq.a2': 'Условия отмены указаны на странице каждого жилья. Напишите в поддержку, и мы всё оформим.',
-  'faq.q3': 'Какие способы оплаты доступны?', 'faq.a3': 'Apple Pay, Google Pay, карты Visa и Mastercard, а также банковский перевод.',
-  'faq.q4': 'Можно ли жить месяц и дольше?', 'faq.a4': 'Да. Для долгого проживания действует месячный тариф и скидки от 7 ночей.',
-  'ftr.about': 'Аренда квартир и домов в Европе и Украине. Для коротких поездок и новой жизни.', 'ftr.company': 'EuroDim', 'ftr.guests': 'Гостям', 'ftr.hosts': 'Собственникам', 'ftr.rights': 'Все права защищены.', 'ftr.photos': 'Демо-фото: Unsplash', 'ftr.brand': 'Фирменный стиль',
-  'misc.lang': 'Язык', 'misc.cur': 'Валюта', 'misc.install': 'Установить приложение', 'misc.back': 'Назад', 'misc.close': 'Закрыть', 'misc.notFound': 'Страница не найдена', 'misc.home': 'На главную', 'misc.draft': 'Вы видите неопубликованные изменения из админки.', 'misc.publish': 'Опубликовать', 'misc.of': 'из',
-  'cat.all': 'Все', 'cat.living': 'Гостиная', 'cat.dining': 'Обеденная зона', 'cat.work': 'Рабочее место', 'cat.bedroom': 'Спальня', 'cat.kitchen': 'Кухня', 'cat.bathroom': 'Ванная', 'cat.balcony': 'Балкон', 'cat.exterior': 'Дом', 'cat.other': 'Другое',
-  'am.wifi': 'Быстрый Wi‑Fi', 'am.kitchen': 'Кухня', 'am.heating': 'Отопление', 'am.selfcheckin': 'Самостоятельное заселение', 'am.tv': 'Телевизор', 'am.washer': 'Стиральная машина', 'am.workspace': 'Рабочее место', 'am.balcony': 'Балкон', 'am.elevator': 'Лифт', 'am.dishwasher': 'Посудомоечная машина', 'am.crib': 'Детская кроватка', 'am.parking': 'Парковка', 'am.petfriendly': 'Можно с животными', 'am.ac': 'Кондиционер', 'am.coffee': 'Кофемашина', 'am.pool': 'Бассейн'
-};
-
 const cs = {
   'nav.home': 'Domů', 'nav.search': 'Hledat', 'nav.map': 'Mapa', 'nav.favorites': 'Oblíbené', 'nav.owners': 'Pro majitele', 'nav.support': 'Podpora', 'nav.trips': 'Moje cesty', 'nav.admin': 'Administrace',
   'hero.title': 'Bydlení v Evropě a na Ukrajině jako doma',
@@ -164,7 +114,7 @@ const cs = {
   's.where': 'Kam', 's.anyCity': 'Jakékoli město', 's.anyCountry': 'Všechny země', 's.checkin': 'Příjezd', 's.checkout': 'Odjezd', 's.guests': 'Hosté', 's.search': 'Hledat', 's.addDates': 'Přidat data',
   'sec.popular': 'Oblíbené destinace', 'sec.popularSub': 'Města, kam Ukrajinci jezdí nejčastěji',
   'sec.recommended': 'Doporučujeme', 'sec.recommendedSub': 'Nejlépe hodnocené hosty',
-  'sec.budget': 'Výhodně', 'sec.budgetSub': 'Pohodlné možnosti do 55 € za noc',
+  'sec.budget': 'Výhodně', 'sec.budgetSub': 'Nejdostupnější ceny za noc',
   'sec.premium': 'Prémiový komfort', 'sec.premiumSub': 'Více prostoru a promyšlený interiér',
   'sec.long': 'Na dlouhodobé bydlení', 'sec.longSub': 'Měsíční cena a slevy od 7 nocí',
   'sec.map': 'Bydlení na mapě', 'sec.mapSub': 'Vyberte čtvrť a porovnejte ceny',
@@ -173,7 +123,7 @@ const cs = {
   'type.all': 'Vše', 'type.studio': 'Studio', 'type.apartment': 'Byt', 'type.house': 'Dům',
   'owners.title': 'Pronajímáte byt v Evropě nebo na Ukrajině?', 'owners.text': 'Přidejte nemovitost na EuroDim a získejte rezervace od hostů, kteří hledají v ukrajinštině. Pomůžeme s fotkami, popisem i příjezdem.',
   'owners.cta': 'Stát se hostitelem',
-  'support.title': 'Podpora nablízku', 'support.text': 'Odpovídáme ukrajinsky, anglicky i rusky. Pomůžeme s rezervací, příjezdem i čímkoli během pobytu.', 'support.cta': 'Kontaktovat podporu',
+  'support.title': 'Podpora nablízku', 'support.text': 'Odpovídáme ukrajinsky a anglicky. Pomůžeme s rezervací, příjezdem i čímkoli během pobytu.', 'support.cta': 'Kontaktovat podporu',
   'fav.title': 'Oblíbené', 'fav.empty': 'Zde se zobrazí uložené nabídky. Klepněte na srdíčko na kartě.',
   'r.title': 'Bydlení', 'r.count': '{n} nabídek', 'f.type': 'Typ', 'f.price': 'Cena do, €', 'f.sort': 'Řazení', 'f.long': 'Dlouhodobě', 'f.reset': 'Zrušit',
   'sort.rec': 'Doporučené', 'sort.priceAsc': 'Od nejlevnějších', 'sort.priceDesc': 'Od nejdražších', 'sort.rating': 'Podle hodnocení',
@@ -213,7 +163,7 @@ const pl = {
   's.where': 'Dokąd', 's.anyCity': 'Dowolne miasto', 's.anyCountry': 'Wszystkie kraje', 's.checkin': 'Przyjazd', 's.checkout': 'Wyjazd', 's.guests': 'Goście', 's.search': 'Szukaj', 's.addDates': 'Dodaj daty',
   'sec.popular': 'Popularne kierunki', 'sec.popularSub': 'Miasta, do których Ukraińcy jeżdżą najczęściej',
   'sec.recommended': 'Polecamy', 'sec.recommendedSub': 'Najwyżej oceniane przez gości',
-  'sec.budget': 'Tanio', 'sec.budgetSub': 'Wygodne opcje do 55 € za noc',
+  'sec.budget': 'Tanio', 'sec.budgetSub': 'Najniższe ceny za noc',
   'sec.premium': 'Komfort premium', 'sec.premiumSub': 'Więcej przestrzeni i przemyślane wnętrza',
   'sec.long': 'Na dłuższy pobyt', 'sec.longSub': 'Cena miesięczna i rabaty od 7 nocy',
   'sec.map': 'Oferty na mapie', 'sec.mapSub': 'Wybierz okolicę i porównaj ceny',
@@ -222,7 +172,7 @@ const pl = {
   'type.all': 'Wszystkie', 'type.studio': 'Kawalerka', 'type.apartment': 'Mieszkanie', 'type.house': 'Dom',
   'owners.title': 'Wynajmujesz mieszkanie w Europie lub Ukrainie?', 'owners.text': 'Dodaj ofertę na EuroDim i otrzymuj rezerwacje od gości szukających po ukraińsku. Pomożemy ze zdjęciami, opisem i zameldowaniem.',
   'owners.cta': 'Zostań gospodarzem',
-  'support.title': 'Pomoc zawsze blisko', 'support.text': 'Odpowiadamy po ukraińsku, angielsku i rosyjsku. Pomożemy z rezerwacją, zameldowaniem i wszystkim podczas pobytu.', 'support.cta': 'Napisz do pomocy',
+  'support.title': 'Pomoc zawsze blisko', 'support.text': 'Odpowiadamy po ukraińsku i angielsku. Pomożemy z rezerwacją, zameldowaniem i wszystkim podczas pobytu.', 'support.cta': 'Napisz do pomocy',
   'fav.title': 'Ulubione', 'fav.empty': 'Tu pojawią się zapisane oferty. Kliknij serce na karcie.',
   'r.title': 'Oferty', 'r.count': '{n} ofert', 'f.type': 'Typ', 'f.price': 'Cena do, €', 'f.sort': 'Sortowanie', 'f.long': 'Długi pobyt', 'f.reset': 'Wyczyść',
   'sort.rec': 'Polecane', 'sort.priceAsc': 'Od najtańszych', 'sort.priceDesc': 'Od najdroższych', 'sort.rating': 'Według ocen',
@@ -262,7 +212,7 @@ const de = {
   's.where': 'Wohin', 's.anyCity': 'Beliebige Stadt', 's.anyCountry': 'Alle Länder', 's.checkin': 'Anreise', 's.checkout': 'Abreise', 's.guests': 'Gäste', 's.search': 'Suchen', 's.addDates': 'Daten wählen',
   'sec.popular': 'Beliebte Reiseziele', 'sec.popularSub': 'Städte, in die Ukrainer am häufigsten reisen',
   'sec.recommended': 'Empfohlen', 'sec.recommendedSub': 'Von Gästen am besten bewertet',
-  'sec.budget': 'Günstig', 'sec.budgetSub': 'Bequeme Optionen unter 55 € pro Nacht',
+  'sec.budget': 'Günstig', 'sec.budgetSub': 'Die günstigsten Preise pro Nacht',
   'sec.premium': 'Premium Komfort', 'sec.premiumSub': 'Mehr Platz und durchdachtes Interieur',
   'sec.long': 'Für lange Aufenthalte', 'sec.longSub': 'Monatspreis und Rabatte ab 7 Nächten',
   'sec.map': 'Unterkünfte auf der Karte', 'sec.mapSub': 'Viertel wählen und Preise vergleichen',
@@ -271,7 +221,7 @@ const de = {
   'type.all': 'Alle', 'type.studio': 'Studio', 'type.apartment': 'Wohnung', 'type.house': 'Haus',
   'owners.title': 'Sie vermieten in Europa oder der Ukraine?', 'owners.text': 'Stellen Sie Ihre Unterkunft auf EuroDim ein und erhalten Sie Buchungen von Gästen, die auf Ukrainisch suchen. Wir helfen mit Fotos, Beschreibung und Check-in.',
   'owners.cta': 'Gastgeber werden',
-  'support.title': 'Hilfe ganz nah', 'support.text': 'Wir antworten auf Ukrainisch, Englisch oder Russisch und helfen bei Buchung, Check-in und allem während des Aufenthalts.', 'support.cta': 'Support kontaktieren',
+  'support.title': 'Hilfe ganz nah', 'support.text': 'Wir antworten auf Ukrainisch oder Englisch und helfen bei Buchung, Check-in und allem während des Aufenthalts.', 'support.cta': 'Support kontaktieren',
   'fav.title': 'Favoriten', 'fav.empty': 'Gespeicherte Unterkünfte erscheinen hier. Tippen Sie auf das Herz.',
   'r.title': 'Unterkünfte', 'r.count': '{n} Angebote', 'f.type': 'Typ', 'f.price': 'Preis bis, €', 'f.sort': 'Sortierung', 'f.long': 'Langzeit', 'f.reset': 'Zurücksetzen',
   'sort.rec': 'Empfohlen', 'sort.priceAsc': 'Preis aufsteigend', 'sort.priceDesc': 'Preis absteigend', 'sort.rating': 'Bewertung',
@@ -303,7 +253,7 @@ const de = {
   'am.wifi': 'Schnelles WLAN', 'am.kitchen': 'Küche', 'am.heating': 'Heizung', 'am.selfcheckin': 'Selbst einchecken', 'am.tv': 'Fernseher', 'am.washer': 'Waschmaschine', 'am.workspace': 'Arbeitsplatz', 'am.balcony': 'Balkon', 'am.elevator': 'Aufzug', 'am.dishwasher': 'Geschirrspüler', 'am.crib': 'Babybett', 'am.parking': 'Parkplatz', 'am.petfriendly': 'Haustiere erlaubt', 'am.ac': 'Klimaanlage', 'am.coffee': 'Kaffeemaschine', 'am.pool': 'Pool'
 };
 
-export const DICT = { uk, en, ru, cs, pl, de };
+export const DICT = { uk, en, cs, pl, de };
 let current = 'uk';
 export const setLang = l => { current = DICT[l] ? l : 'uk'; document.documentElement.lang = current; };
 export const getLang = () => current;
@@ -316,7 +266,7 @@ export function t(key, vars) {
 export function L(obj) {
   if (!obj) return '';
   if (typeof obj === 'string') return obj;
-  const order = current === 'ru' ? ['ru', 'uk', 'en'] : current === 'uk' ? ['uk', 'en'] : [current, 'en', 'uk'];
+  const order = current === 'uk' ? ['uk', 'en'] : [current, 'en', 'uk'];
   for (const k of order) if (obj[k]) return obj[k];
   return Object.values(obj).find(Boolean) || '';
 }

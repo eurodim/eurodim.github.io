@@ -4,6 +4,8 @@ import { icon, esc, $, $$, toast, img, srcset, leaflet, tiles, reveal } from './
 
 const app = $('#app');
 const fmt = (eur, exact) => S.money(eur, S.prefs.cur, { locale: LOCALE[getLang()], exact });
+// main currency (hryvnia by default) with euro next to it
+const fmt2 = eur => S.prefs.cur === 'EUR' ? fmt(eur) : `${fmt(eur)} <span class="eur">${S.money(eur, 'EUR', { locale: LOCALE[getLang()] })}</span>`;
 const cityName = id => { const c = S.city(id); return c ? L(c.name) : id; };
 const countryName = code => { const c = S.country(code); return c ? L(c.name) : code; };
 const dateFmt = (s, o = { day: 'numeric', month: 'short' }) => new Date(s + 'T12:00:00').toLocaleDateString(LOCALE[getLang()], o);
@@ -96,7 +98,7 @@ addEventListener('scroll', () => $('#hdr').classList.toggle('scrolled', scrollY 
 function card(l) {
   const ph = l.photos.slice(0, 5);
   const fav = S.isFav(l.id);
-  const price = `<b>${fmt(l.priceNight)}</b> <span class="muted">${t('card.night')}</span>`;
+  const price = `<b>${fmt(l.priceNight)}</b> <span class="eur">${S.money(l.priceNight, 'EUR', { locale: LOCALE[getLang()] })}</span> <span class="muted">${t('card.night')}</span>`;
   return `<a class="card reveal" href="#/l/${l.id}" data-id="${l.id}" data-i="0">
     <div class="ph">
       <img src="${img(ph[0]?.url, 640, 540)}" srcset="${srcset(ph[0]?.url, [400, 640, 900])}" sizes="(max-width:600px) 80vw, 320px" alt="${esc(L(l.title))}" loading="lazy" decoding="async">
@@ -110,7 +112,7 @@ function card(l) {
       <div class="row1"><span>${esc(cityName(l.city))}, ${esc(countryName(l.country))}</span><span class="rating">${icon('star', 'sm')} ${l.rating ? l.rating.toFixed(2) : ''}</span></div>
       <div class="t">${esc(L(l.title))}</div>
       <div class="facts">${t('type.' + l.type)} · ${l.area} м² · ${t('card.guests', { n: l.guests })}</div>
-      <div class="price">${price}${l.longTerm && l.priceMonth ? ` <span class="muted">· ${fmt(l.priceMonth)} ${t('card.month')}</span>` : ''}</div>
+      <div class="price">${price}${l.longTerm && l.priceMonth ? `<div class="muted xs">${fmt(l.priceMonth)} ${t('card.month')}</div>` : ''}</div>
     </div>
   </a>`;
 }
@@ -160,7 +162,7 @@ async function mapWith(el, items, { zoom, center } = {}) {
   items.forEach(l => {
     const ic = Lf.divIcon({ className: '', html: `<span class="mk">${fmt(l.priceNight)}</span>`, iconSize: [0, 0] });
     const mk = Lf.marker([l.lat, l.lng], { icon: ic }).addTo(m);
-    mk.bindPopup(`<a class="pop" href="#/l/${l.id}"><img src="${img(cover(l), 480, 280)}" alt=""><div><b>${esc(L(l.title))}</b><br>${esc(cityName(l.city))} · ${fmt(l.priceNight)} ${t('card.night')}</div></a>`);
+    mk.bindPopup(`<a class="pop" href="#/l/${l.id}"><img src="${img(cover(l), 480, 280)}" alt=""><div><b>${esc(L(l.title))}</b><br>${esc(cityName(l.city))} · ${fmt2(l.priceNight)} ${t('card.night')}</div></a>`);
     pts.push([l.lat, l.lng]);
   });
   if (center) m.setView(center, zoom || 13); else if (pts.length) m.fitBounds(pts, { padding: [40, 40], maxZoom: 13 }); else m.setView([50, 15], 4);
@@ -323,9 +325,9 @@ function listingPage(id, q) {
     if (!st.in || st.out || d <= st.in) { st.in = d; st.out = ''; } else st.out = d; drawCal(); drawBox(); };
   const drawBox = () => {
     const qt = S.quote(l, st.in, st.out, st.extras, st.g);
-    const extrasHtml = S.cat().settings.extras.map(x => `<label class="check"><input type="checkbox" value="${x.id}" ${st.extras.includes(x.id) ? 'checked' : ''}> ${esc(L(x.name))} <span class="muted" style="margin-left:auto">${fmt(x.price)}${x.per === 'night' ? ' / ' + t('card.night') : ''}</span></label>`).join('');
+    const extrasHtml = S.cat().settings.extras.map(x => `<label class="check"><input type="checkbox" value="${x.id}" ${st.extras.includes(x.id) ? 'checked' : ''}> ${esc(L(x.name))} <span class="muted" style="margin-left:auto">${fmt2(x.price)}${x.per === 'night' ? ' / ' + t('card.night') : ''}</span></label>`).join('');
     $('#bookbox').innerHTML = `
-      <div class="row"><span class="pr">${fmt(l.priceNight)}</span><span class="muted">${t('card.night')}</span><span class="spacer"></span>${l.priceMonth ? `<span class="small muted">${fmt(l.priceMonth)} / ${t('card.month')}</span>` : ''}</div>
+      <div class="row"><span class="pr">${fmt2(l.priceNight)}</span><span class="muted">${t('card.night')}</span></div>${l.priceMonth ? `<div class="small muted">${fmt2(l.priceMonth)} / ${t('card.month')}</div>` : ''}
       <div class="dates">
         <div class="field"><label for="bIn">${t('s.checkin')}</label><input id="bIn" type="date" min="${td}" value="${st.in}"></div>
         <div class="field"><label for="bOut">${t('s.checkout')}</label><input id="bOut" type="date" min="${st.in ? S.addDays(st.in, 1) : td}" value="${st.out}"></div>
@@ -338,10 +340,10 @@ function listingPage(id, q) {
         ${qt.cleaning ? `<div><span>${t('p.clean')}</span><span>${fmt(qt.cleaning)}</span></div>` : ''}
         ${qt.extras ? `<div><span>${t('p.extras')}</span><span>${fmt(qt.extras)}</span></div>` : ''}
         <div><span>${t('p.service')}</span><span>${fmt(qt.fee)}</span></div>
-        <div class="tot"><span>${t('p.total')}</span><span>${fmt(qt.total)}</span></div></div>` : `<p class="small ${qt.error && qt.error !== 'p.select' ? 'warn' : 'muted'}" style="margin:12px 0 0">${t(qt.error || 'p.select', { n: qt.min })}</p>`}
+        <div class="tot"><span>${t('p.total')}</span><span>${fmt2(qt.total)}</span></div></div>` : `<p class="small ${qt.error && qt.error !== 'p.select' ? 'warn' : 'muted'}" style="margin:12px 0 0">${t(qt.error || 'p.select', { n: qt.min })}</p>`}
       <button class="btn btn-primary btn-block btn-lg" id="bGo" style="margin-top:16px" ${qt.ok ? '' : 'disabled'}>${t('l.book')}</button>
       <p class="xs muted" style="text-align:center;margin:10px 0 0">${l.demo ? t('b.test') : t('cancel.' + (l.cancellation || 'flexible'))}</p>`;
-    $('#mbook').innerHTML = `<div><b>${qt.ok ? fmt(qt.total) : fmt(l.priceNight)}</b> <span class="muted small">${qt.ok ? t('p.total').toLowerCase() : t('card.night')}</span>${qt.ok ? `<div class="xs muted">${dateFmt(st.in)} · ${dateFmt(st.out)}</div>` : ''}</div>
+    $('#mbook').innerHTML = `<div><b>${qt.ok ? fmt2(qt.total) : fmt2(l.priceNight)}</b> <span class="muted small">${qt.ok ? t('p.total').toLowerCase() : t('card.night')}</span>${qt.ok ? `<div class="xs muted">${dateFmt(st.in)} · ${dateFmt(st.out)}</div>` : ''}</div>
       <button class="btn btn-primary" id="mGo">${qt.ok ? t('l.book') : t('s.addDates')}</button>`;
     $('#bIn').onchange = e => { st.in = e.target.value; if (st.out && st.out <= st.in) st.out = ''; drawBox(); drawCal(); };
     $('#bOut').onchange = e => { st.out = e.target.value; drawBox(); drawCal(); };
@@ -410,7 +412,7 @@ function bookPage(id, q) {
           ${qt.cleaning ? `<div><span>${t('p.clean')}</span><span>${fmt(qt.cleaning)}</span></div>` : ''}
           ${qt.extras ? `<div><span>${t('p.extras')}</span><span>${fmt(qt.extras)}</span></div>` : ''}
           <div><span>${t('p.service')}</span><span>${fmt(qt.fee)}</span></div>
-          <div class="tot"><span>${t('p.total')}</span><span>${fmt(qt.total)}</span></div></div>
+          <div class="tot"><span>${t('p.total')}</span><span>${fmt2(qt.total)}</span></div></div>
         <p class="xs muted" style="margin-top:14px">${t('cancel.' + (l.cancellation || 'flexible'))}</p>
       </aside></div></div>`;
     const m = $('#bkMain');
@@ -470,7 +472,7 @@ function confirmation(code) {
         <dt>${t('b.code')}</dt><dd><b>${code}</b></dd>
         <dt>${t('b.dates')}</dt><dd>${dateFmt(b.checkIn, { day: 'numeric', month: 'long' })}, ${l.checkIn} · ${dateFmt(b.checkOut, { day: 'numeric', month: 'long', year: 'numeric' })}, ${l.checkOut}</dd>
         <dt>${t('b.guests')}</dt><dd>${b.guests}</dd>
-        <dt>${t('p.total')}</dt><dd>${fmt(b.amount)}</dd>
+        <dt>${t('p.total')}</dt><dd>${fmt2(b.amount)}</dd>
         <dt>${t('b.addr')}</dt><dd>${esc(address)}<br><a class="btn btn-text" style="padding-left:0" href="${maps}" target="_blank" rel="noopener">${icon('map', 'sm')} ${t('l.maps')}</a></dd>
         <dt>${t('b.instr')}</dt><dd>${esc(instr)}</dd>
         <dt>${t('b.pin')}</dt><dd id="pinBox">${pinVisible ? `<span class="pin">${pin}</span>` : `<p class="small muted" style="margin:0 0 8px">${t('b.pinLater')}</p>${b.test ? `<button class="btn btn-sm btn-ghost" id="pinTest">${icon('lock', 'sm')} ${t('b.pinTest')}</button>` : ''}`}</dd>

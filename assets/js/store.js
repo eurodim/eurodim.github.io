@@ -21,7 +21,9 @@ export function discardDraft() { localStorage.removeItem(K.draft); state.isDraft
 export function markPublished() { localStorage.removeItem(K.draft); state.isDraft = false; state.published = structuredClone(state.catalog); }
 
 // prefs
-export const prefs = Object.assign({ lang: null, cur: 'EUR' }, read(K.prefs, {}));
+export const prefs = Object.assign({ lang: null, cur: 'UAH' }, read(K.prefs, {}));
+if (prefs.v !== 2) { prefs.cur = 'UAH'; if (prefs.lang === 'ru') prefs.lang = 'uk'; prefs.v = 2; }
+if (prefs.lang === 'ru') prefs.lang = 'uk';
 export const savePrefs = () => write(K.prefs, prefs);
 
 // favorites

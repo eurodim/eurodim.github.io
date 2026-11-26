@@ -113,6 +113,7 @@ function wrap(ctx, text, x, y, maxW, lh, maxLines = 3) {
 const L = o => (o && (o.uk || o.en || Object.values(o)[0])) || '';
 const cityOf = id => { for (const c of cat.countries) { const x = c.cities.find(y => y.id === id); if (x) return { city: L(x.name), country: L(c.name), flag: c.flag }; } return {}; };
 const eur = v => new Intl.NumberFormat('uk-UA', { style: 'currency', currency: 'EUR', currencyDisplay: 'narrowSymbol', maximumFractionDigits: 0 }).format(v);
+const uah = v => new Intl.NumberFormat('uk-UA', { style: 'currency', currency: 'UAH', currencyDisplay: 'narrowSymbol', maximumFractionDigits: 0 }).format(v * (cat.settings.rates.UAH || 1));
 
 // Covers and avatars
 async function drawCovers() {
@@ -143,7 +144,7 @@ function caption(l) {
   const am = { wifi: 'Wi‑Fi', washer: 'пральна машина', workspace: 'робоче місце', balcony: 'балкон', ac: 'кондиціонер', parking: 'паркування', dishwasher: 'посудомийна машина', crib: 'дитяче ліжечко', petfriendly: 'можна з тваринами' };
   const list = l.amenities.filter(a => am[a]).slice(0, 4).map(a => am[a]).join(', ');
   const tag = s => '#' + String(s).replace(/[^\p{L}\p{N}]/gu, '');
-  return `${c.flag || ''} ${c.city}, ${c.country}\n${L(l.title)}\n\n${L(l.description).split('. ').slice(0, 2).join('. ').replace(/\.?$/, '.')}\n\n🏠 ${l.area} м², до ${l.guests} гостей\n✨ ${list}\n🔑 Самостійне заселення\n💶 від ${eur(l.priceNight)} за ніч${l.longTerm && l.priceMonth ? `, ${eur(l.priceMonth)} за місяць` : ''}\n\nБронювання: ${SITE}#/l/${l.id}\n\n#EuroDim ${tag(c.city)} ${tag('житло' + c.city)} #українцізакордоном #орендаквартири`;
+  return `${c.flag || ''} ${c.city}, ${c.country}\n${L(l.title)}\n\n${L(l.description).split('. ').slice(0, 2).join('. ').replace(/\.?$/, '.')}\n\n🏠 ${l.area} м², до ${l.guests} гостей\n✨ ${list}\n🔑 Самостійне заселення\n💶 від ${uah(l.priceNight)} (${eur(l.priceNight)}) за ніч${l.longTerm && l.priceMonth ? `, ${uah(l.priceMonth)} (${eur(l.priceMonth)}) за місяць` : ''}\n\nБронювання: ${SITE}#/l/${l.id}\n\n#EuroDim ${tag(c.city)} ${tag('житло' + c.city)} #українцізакордоном #орендаквартири`;
 }
 async function render() {
   const l = cat.listings.find(x => x.id === $('gL').value); const [w, h] = SIZES[$('gF').value]; const fmt = $('gF').value;
@@ -159,13 +160,13 @@ async function render() {
     c.fillStyle = '#6B7280'; c.font = `500 ${Math.round(h * .045)}px Onest`; c.fillText(`${c0.city}, ${c0.country}`, x, h * .38);
     c.fillStyle = INK; c.font = `700 ${Math.round(h * .068)}px Onest`; const n = wrap(c, title, x, h * .38 + h * .09, tw, h * .08, 3);
     c.fillStyle = BLUE; c.beginPath(); c.roundRect(x, h - pad - 84, Math.min(tw, 360), 84, 42); c.fill();
-    c.fillStyle = '#fff'; c.font = `700 34px Onest`; c.fillText(`від ${eur(l.priceNight)} / ніч`, x + 28, h - pad - 30);
+    c.fillStyle = '#fff'; c.font = `700 34px Onest`; c.fillText(`від ${uah(l.priceNight)} / ніч`, x + 28, h - pad - 30);
   } else {
     const ph = fmt === 'story' ? h * .62 : h * .66;
     if (im) { c.save(); c.beginPath(); c.roundRect(pad, pad, w - pad * 2, ph - pad, 40); c.clip(); cover(c, im, pad, pad, w - pad * 2, ph - pad); c.restore(); }
     c.fillStyle = 'rgba(255,255,255,.94)'; c.beginPath(); c.roundRect(pad + 28, pad + 28, 300, 76, 38); c.fill(); mark(c, pad + 40, pad + 38, 56); word(c, pad + 108, pad + 80, 38);
     c.fillStyle = AMBER; c.beginPath(); c.roundRect(w - pad - 330, ph - 120, 300, 86, 43); c.fill();
-    c.fillStyle = INK; c.font = '700 38px Onest'; c.textAlign = 'center'; c.fillText(`${eur(l.priceNight)} / ніч`, w - pad - 180, ph - 64); c.textAlign = 'left';
+    c.fillStyle = INK; c.font = '700 38px Onest'; c.textAlign = 'center'; c.fillText(`${uah(l.priceNight)} / ніч`, w - pad - 180, ph - 64); c.textAlign = 'left';
     let y = ph + 70; c.fillStyle = '#6B7280'; c.font = '500 38px Onest'; c.fillText(`${c0.flag || ''} ${c0.city}, ${c0.country}`, pad, y);
     c.fillStyle = INK; c.font = `700 ${fmt === 'story' ? 72 : 62}px Onest`; const n = wrap(c, title, pad, y + 84, w - pad * 2, fmt === 'story' ? 84 : 72, 3);
     y += 84 + n * (fmt === 'story' ? 84 : 72) + 10;
