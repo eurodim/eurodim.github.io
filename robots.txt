@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /brand/
-Sitemap: https://badenbaden777.github.io/eurodim/sitemap.xml
+Sitemap: https://eurodim.github.io/sitemap.xml

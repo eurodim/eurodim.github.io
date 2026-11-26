@@ -107,7 +107,7 @@ export const savePins = p => write(K.pins, p);
 export const leads = () => read(K.leads, []);
 export function addLead(l) { const a = leads(); a.push({ ...l, at: new Date().toISOString() }); write(K.leads, a); }
 export const saveLeads = a => write(K.leads, a);
-export const gh = () => read(K.gh, { owner: 'badenbaden777', repo: 'eurodim', branch: 'main', token: '' });
+export const gh = () => read(K.gh, { owner: 'eurodim', repo: 'eurodim.github.io', branch: 'main', token: '' });
 export const saveGh = v => write(K.gh, v);
 
 export function slugify(s) {

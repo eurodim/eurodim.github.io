@@ -4,9 +4,9 @@
 
 ## Как пользоваться
 
-- Сайт: https://badenbaden777.github.io/eurodim/
-- Админка: https://badenbaden777.github.io/eurodim/#/admin
-- Фирменный стиль и генератор постов: https://badenbaden777.github.io/eurodim/brand/
+- Сайт: https://eurodim.github.io/
+- Админка: https://eurodim.github.io/#/admin
+- Фирменный стиль и генератор постов: https://eurodim.github.io/brand/
 
 ### Добавить квартиру
 
