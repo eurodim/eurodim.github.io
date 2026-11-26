@@ -1,0 +1,4295 @@
+{
+ "version": 1,
+ "updatedAt": "2026-11-26T16:30:53.717Z",
+ "settings": {
+  "baseCurrency": "EUR",
+  "rates": {
+   "EUR": 1,
+   "UAH": 48.6,
+   "CZK": 25.1,
+   "PLN": 4.26,
+   "USD": 1.07
+  },
+  "serviceFeePct": 6,
+  "ownerCommissionPct": 15,
+  "extras": [
+   {
+    "id": "transfer",
+    "name": {
+     "uk": "Трансфер з вокзалу або аеропорту",
+     "en": "Station or airport transfer"
+    },
+    "price": 35,
+    "per": "stay"
+   },
+   {
+    "id": "early",
+    "name": {
+     "uk": "Раннє заселення",
+     "en": "Early check-in"
+    },
+    "price": 15,
+    "per": "stay"
+   },
+   {
+    "id": "linen",
+    "name": {
+     "uk": "Додатковий комплект білизни",
+     "en": "Extra linen set"
+    },
+    "price": 8,
+    "per": "stay"
+   },
+   {
+    "id": "cot",
+    "name": {
+     "uk": "Дитяче ліжечко",
+     "en": "Baby cot"
+    },
+    "price": 4,
+    "per": "night"
+   }
+  ],
+  "contacts": {
+   "email": "",
+   "telegram": "",
+   "whatsapp": "",
+   "phone": ""
+  },
+  "paymentsMode": "test"
+ },
+ "countries": [
+  {
+   "code": "UA",
+   "flag": "🇺🇦",
+   "name": {
+    "uk": "Україна",
+    "en": "Ukraine",
+    "ru": "Украина",
+    "cs": "Ukrajina",
+    "pl": "Ukraina",
+    "de": "Ukraine"
+   },
+   "cities": [
+    {
+     "id": "kyiv",
+     "name": {
+      "uk": "Київ",
+      "en": "Kyiv",
+      "ru": "Киев"
+     },
+     "lat": 50.4501,
+     "lng": 30.5234,
+     "photo": "https://images.unsplash.com/photo-1561542320-9a18cd340469",
+     "active": true
+    },
+    {
+     "id": "lviv",
+     "name": {
+      "uk": "Львів",
+      "en": "Lviv",
+      "ru": "Львов"
+     },
+     "lat": 49.8397,
+     "lng": 24.0297,
+     "photo": "",
+     "active": true
+    },
+    {
+     "id": "odesa",
+     "name": {
+      "uk": "Одеса",
+      "en": "Odesa",
+      "ru": "Одесса"
+     },
+     "lat": 46.4825,
+     "lng": 30.7233,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "CZ",
+   "flag": "🇨🇿",
+   "name": {
+    "uk": "Чехія",
+    "en": "Czechia",
+    "ru": "Чехия",
+    "cs": "Česko",
+    "pl": "Czechy",
+    "de": "Tschechien"
+   },
+   "cities": [
+    {
+     "id": "prague",
+     "name": {
+      "uk": "Прага",
+      "en": "Prague",
+      "ru": "Прага"
+     },
+     "lat": 50.0755,
+     "lng": 14.4378,
+     "photo": "https://images.unsplash.com/photo-1541849546-216549ae216d",
+     "active": true
+    },
+    {
+     "id": "brno",
+     "name": {
+      "uk": "Брно",
+      "en": "Brno",
+      "ru": "Брно"
+     },
+     "lat": 49.1951,
+     "lng": 16.6068,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "PL",
+   "flag": "🇵🇱",
+   "name": {
+    "uk": "Польща",
+    "en": "Poland",
+    "ru": "Польша",
+    "cs": "Polsko",
+    "pl": "Polska",
+    "de": "Polen"
+   },
+   "cities": [
+    {
+     "id": "warsaw",
+     "name": {
+      "uk": "Варшава",
+      "en": "Warsaw",
+      "ru": "Варшава"
+     },
+     "lat": 52.2297,
+     "lng": 21.0122,
+     "photo": "https://images.unsplash.com/photo-1519197924294-4ba991a11128",
+     "active": true
+    },
+    {
+     "id": "krakow",
+     "name": {
+      "uk": "Краків",
+      "en": "Kraków",
+      "ru": "Краков"
+     },
+     "lat": 50.0647,
+     "lng": 19.945,
+     "photo": "",
+     "active": true
+    },
+    {
+     "id": "wroclaw",
+     "name": {
+      "uk": "Вроцлав",
+      "en": "Wrocław",
+      "ru": "Вроцлав"
+     },
+     "lat": 51.1079,
+     "lng": 17.0385,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "DE",
+   "flag": "🇩🇪",
+   "name": {
+    "uk": "Німеччина",
+    "en": "Germany",
+    "ru": "Германия",
+    "cs": "Německo",
+    "pl": "Niemcy",
+    "de": "Deutschland"
+   },
+   "cities": [
+    {
+     "id": "berlin",
+     "name": {
+      "uk": "Берлін",
+      "en": "Berlin",
+      "ru": "Берлин"
+     },
+     "lat": 52.52,
+     "lng": 13.405,
+     "photo": "https://images.unsplash.com/photo-1560969184-10fe8719e047",
+     "active": true
+    },
+    {
+     "id": "munich",
+     "name": {
+      "uk": "Мюнхен",
+      "en": "Munich",
+      "ru": "Мюнхен"
+     },
+     "lat": 48.1351,
+     "lng": 11.582,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "FR",
+   "flag": "🇫🇷",
+   "name": {
+    "uk": "Франція",
+    "en": "France",
+    "ru": "Франция",
+    "cs": "Francie",
+    "pl": "Francja",
+    "de": "Frankreich"
+   },
+   "cities": [
+    {
+     "id": "paris",
+     "name": {
+      "uk": "Париж",
+      "en": "Paris",
+      "ru": "Париж"
+     },
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "photo": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+     "active": true
+    },
+    {
+     "id": "nice",
+     "name": {
+      "uk": "Ніцца",
+      "en": "Nice",
+      "ru": "Ницца"
+     },
+     "lat": 43.7102,
+     "lng": 7.262,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "IT",
+   "flag": "🇮🇹",
+   "name": {
+    "uk": "Італія",
+    "en": "Italy",
+    "ru": "Италия",
+    "cs": "Itálie",
+    "pl": "Włochy",
+    "de": "Italien"
+   },
+   "cities": [
+    {
+     "id": "rome",
+     "name": {
+      "uk": "Рим",
+      "en": "Rome",
+      "ru": "Рим"
+     },
+     "lat": 41.9028,
+     "lng": 12.4964,
+     "photo": "https://images.unsplash.com/photo-1552832230-c0197dd311b5",
+     "active": true
+    },
+    {
+     "id": "milan",
+     "name": {
+      "uk": "Мілан",
+      "en": "Milan",
+      "ru": "Милан"
+     },
+     "lat": 45.4642,
+     "lng": 9.19,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "ES",
+   "flag": "🇪🇸",
+   "name": {
+    "uk": "Іспанія",
+    "en": "Spain",
+    "ru": "Испания",
+    "cs": "Španělsko",
+    "pl": "Hiszpania",
+    "de": "Spanien"
+   },
+   "cities": [
+    {
+     "id": "barcelona",
+     "name": {
+      "uk": "Барселона",
+      "en": "Barcelona",
+      "ru": "Барселона"
+     },
+     "lat": 41.3874,
+     "lng": 2.1686,
+     "photo": "https://images.unsplash.com/photo-1583422409516-2895a77efded",
+     "active": true
+    },
+    {
+     "id": "madrid",
+     "name": {
+      "uk": "Мадрид",
+      "en": "Madrid",
+      "ru": "Мадрид"
+     },
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "AT",
+   "flag": "🇦🇹",
+   "name": {
+    "uk": "Австрія",
+    "en": "Austria",
+    "ru": "Австрия",
+    "cs": "Rakousko",
+    "pl": "Austria",
+    "de": "Österreich"
+   },
+   "cities": [
+    {
+     "id": "vienna",
+     "name": {
+      "uk": "Відень",
+      "en": "Vienna",
+      "ru": "Вена"
+     },
+     "lat": 48.2082,
+     "lng": 16.3738,
+     "photo": "https://images.unsplash.com/photo-1516550893923-42d28e5677af",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "NL",
+   "flag": "🇳🇱",
+   "name": {
+    "uk": "Нідерланди",
+    "en": "Netherlands",
+    "ru": "Нидерланды",
+    "cs": "Nizozemsko",
+    "pl": "Holandia",
+    "de": "Niederlande"
+   },
+   "cities": [
+    {
+     "id": "amsterdam",
+     "name": {
+      "uk": "Амстердам",
+      "en": "Amsterdam",
+      "ru": "Амстердам"
+     },
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "photo": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "BE",
+   "flag": "🇧🇪",
+   "name": {
+    "uk": "Бельгія",
+    "en": "Belgium",
+    "ru": "Бельгия",
+    "cs": "Belgie",
+    "pl": "Belgia",
+    "de": "Belgien"
+   },
+   "cities": [
+    {
+     "id": "brussels",
+     "name": {
+      "uk": "Брюссель",
+      "en": "Brussels",
+      "ru": "Брюссель"
+     },
+     "lat": 50.8503,
+     "lng": 4.3517,
+     "photo": "https://images.unsplash.com/photo-1559113202-c916b8e44373",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "CH",
+   "flag": "🇨🇭",
+   "name": {
+    "uk": "Швейцарія",
+    "en": "Switzerland",
+    "ru": "Швейцария",
+    "cs": "Švýcarsko",
+    "pl": "Szwajcaria",
+    "de": "Schweiz"
+   },
+   "cities": [
+    {
+     "id": "zurich",
+     "name": {
+      "uk": "Цюрих",
+      "en": "Zurich",
+      "ru": "Цюрих"
+     },
+     "lat": 47.3769,
+     "lng": 8.5417,
+     "photo": "https://images.unsplash.com/photo-1515488764276-beab7607c1e6",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "SK",
+   "flag": "🇸🇰",
+   "name": {
+    "uk": "Словаччина",
+    "en": "Slovakia",
+    "ru": "Словакия",
+    "cs": "Slovensko",
+    "pl": "Słowacja",
+    "de": "Slowakei"
+   },
+   "cities": [
+    {
+     "id": "bratislava",
+     "name": {
+      "uk": "Братислава",
+      "en": "Bratislava",
+      "ru": "Братислава"
+     },
+     "lat": 48.1486,
+     "lng": 17.1077,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "PT",
+   "flag": "🇵🇹",
+   "name": {
+    "uk": "Португалія",
+    "en": "Portugal",
+    "ru": "Португалия",
+    "cs": "Portugalsko",
+    "pl": "Portugalia",
+    "de": "Portugal"
+   },
+   "cities": [
+    {
+     "id": "lisbon",
+     "name": {
+      "uk": "Лісабон",
+      "en": "Lisbon",
+      "ru": "Лиссабон"
+     },
+     "lat": 38.7223,
+     "lng": -9.1393,
+     "photo": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "HR",
+   "flag": "🇭🇷",
+   "name": {
+    "uk": "Хорватія",
+    "en": "Croatia",
+    "ru": "Хорватия",
+    "cs": "Chorvatsko",
+    "pl": "Chorwacja",
+    "de": "Kroatien"
+   },
+   "cities": [
+    {
+     "id": "split",
+     "name": {
+      "uk": "Спліт",
+      "en": "Split",
+      "ru": "Сплит"
+     },
+     "lat": 43.5081,
+     "lng": 16.4402,
+     "photo": "https://images.unsplash.com/photo-1555990538-c48ab0a194b5",
+     "active": true
+    },
+    {
+     "id": "dubrovnik",
+     "name": {
+      "uk": "Дубровник",
+      "en": "Dubrovnik",
+      "ru": "Дубровник"
+     },
+     "lat": 42.6507,
+     "lng": 18.0944,
+     "photo": "",
+     "active": true
+    }
+   ],
+   "active": true
+  },
+  {
+   "code": "GR",
+   "flag": "🇬🇷",
+   "name": {
+    "uk": "Греція",
+    "en": "Greece",
+    "ru": "Греция",
+    "cs": "Řecko",
+    "pl": "Grecja",
+    "de": "Griechenland"
+   },
+   "cities": [
+    {
+     "id": "athens",
+     "name": {
+      "uk": "Афіни",
+      "en": "Athens",
+      "ru": "Афины"
+     },
+     "lat": 37.9838,
+     "lng": 23.7275,
+     "photo": "https://images.unsplash.com/photo-1555993539-1732b0258235",
+     "active": true
+    },
+    {
+     "id": "santorini",
+     "name": {
+      "uk": "Санторіні",
+      "en": "Santorini",
+      "ru": "Санторини"
+     },
+     "lat": 36.3932,
+     "lng": 25.4615,
+     "photo": "https://images.unsplash.com/photo-1533105079780-92b9be482077",
+     "active": true
+    }
+   ],
+   "active": true
+  }
+ ],
+ "owners": [
+  {
+   "id": "own-1",
+   "name": "EuroDim (демо)",
+   "email": "",
+   "phone": "",
+   "commissionPct": 15,
+   "note": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "ed-001",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": true,
+   "country": "UA",
+   "city": "kyiv",
+   "title": {
+    "uk": "Світла квартира біля Золотих воріт",
+    "en": "Bright flat near the Golden Gate"
+   },
+   "description": {
+    "uk": "Двокімнатна квартира в тихому дворі за п'ять хвилин пішки від Золотих воріт і метро. Окрема спальня з двоспальним ліжком, вітальня з розкладним диваном і кухня з усім для готування. Є балкон, пральна машина та робоче місце з швидким інтернетом. Підходить для пари, сім'ї з дитиною або робочої поїздки.",
+    "en": "A two room flat in a quiet courtyard, five minutes on foot from the Golden Gate and the metro. Separate bedroom with a double bed, living room with a sofa bed and a fully equipped kitchen. Balcony, washing machine and a desk with fast internet. Great for couples, families with a child or work trips."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 56,
+   "priceNight": 48,
+   "priceMonth": 840,
+   "cleaningFee": 30,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600566753104-685f4f24cb4d",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556020685-ae41abfc9365",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+     "cat": "balcony"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 50.4376,
+   "lng": 30.52207,
+   "address": "",
+   "distanceCenter": 1.6,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "workspace",
+    "balcony",
+    "elevator"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "owner": "own-1",
+   "rating": 4.85,
+   "reviews": [
+    {
+     "name": "Олена",
+     "rating": 5,
+     "date": "2026-03-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Тарас",
+     "rating": 5,
+     "date": "2026-04-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-002",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "budget",
+   "longTerm": true,
+   "country": "UA",
+   "city": "kyiv",
+   "title": {
+    "uk": "Затишна студія на Подолі",
+    "en": "Cosy studio in Podil"
+   },
+   "description": {
+    "uk": "Невелика, але продумана студія на Подолі, поруч Контрактова площа, кав'ярні та набережна. Зручне ліжко, кухонний куточок, пральна машина і стіл для роботи. Вигідна ціна для проживання на місяць і довше.",
+    "en": "A small but well planned studio in Podil, close to Kontraktova Square, cafés and the riverside. Comfortable bed, kitchenette, washing machine and a work desk. Good monthly rate for longer stays."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 30,
+   "priceNight": 29,
+   "priceMonth": 500,
+   "cleaningFee": 18,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1631679706909-1844bbd07221",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1565538810643-b5bdb714032a",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560448075-bb485b067938",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1574362848149-11496d93a7c7",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 50.44112,
+   "lng": 30.52041,
+   "address": "",
+   "distanceCenter": 2.6,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "workspace",
+    "washer"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04"
+   ],
+   "owner": "own-1",
+   "rating": 4.65,
+   "reviews": [
+    {
+     "name": "Андрій",
+     "rating": 5,
+     "date": "2026-04-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Оксана",
+     "rating": 5,
+     "date": "2026-05-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    },
+    {
+     "name": "Віктор",
+     "rating": 4,
+     "date": "2026-06-22",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-003",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "UA",
+   "city": "lviv",
+   "title": {
+    "uk": "Апартаменти в австрійському будинку біля Ратуші",
+    "en": "Flat in an Austrian era building near the Town Hall"
+   },
+   "description": {
+    "uk": "Квартира у старому будинку з високими стелями та великими вікнами, до площі Ринок сім хвилин пішки. Спальня з новим матрацом, світла вітальня, кухня з посудомийною машиною. Є дитяче ліжечко за запитом. Ввечері тихо, вікна виходять у двір.",
+    "en": "A flat in an old building with high ceilings and large windows, seven minutes on foot to Rynok Square. Bedroom with a new mattress, bright living room and a kitchen with a dishwasher. Baby cot on request. Quiet in the evening, windows face the courtyard."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 60,
+   "priceNight": 45,
+   "priceMonth": 1010,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1616046229478-9901c5536a45",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616137466211-f939a420be84",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1588854337236-6889d631faa8",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1595514535415-dae8580c416c",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1523217582562-09d0def993a6",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 49.8349,
+   "lng": 24.03711,
+   "address": "",
+   "distanceCenter": 0.5,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "dishwasher",
+    "crib"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-24",
+    "2027-01-25"
+   ],
+   "owner": "own-1",
+   "rating": 4.81,
+   "reviews": [
+    {
+     "name": "Ірина",
+     "rating": 5,
+     "date": "2026-05-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Дмитро",
+     "rating": 5,
+     "date": "2026-06-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-004",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "house",
+   "tier": "mid",
+   "longTerm": true,
+   "country": "UA",
+   "city": "lviv",
+   "title": {
+    "uk": "Будинок для сім'ї у Брюховичах",
+    "en": "Family house in Briukhovychi"
+   },
+   "description": {
+    "uk": "Окремий будинок серед сосон за 20 хвилин від центру Львова. Три спальні, простора кухня-їдальня, власний двір і місце для двох авто. Можна з домашніми улюбленцями. Гарний варіант для великої родини або тривалого проживання.",
+    "en": "A detached house among pine trees, 20 minutes from Lviv centre. Three bedrooms, a spacious kitchen and dining area, private yard and parking for two cars. Pets welcome. A good option for a big family or a long stay."
+   },
+   "rooms": 4,
+   "bedrooms": 3,
+   "bathrooms": 1,
+   "guests": 7,
+   "area": 110,
+   "priceNight": 72,
+   "priceMonth": 1250,
+   "cleaningFee": 30,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1572120360610-d971b9d7767c",
+     "cat": "exterior"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1617103996702-96ff29b1c467",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600607688066-890987f18a86",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560440021-33f9b867899d",
+     "cat": "dining"
+    }
+   ],
+   "video": "",
+   "lat": 49.85118,
+   "lng": 24.02521,
+   "address": "",
+   "distanceCenter": 3.7,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "parking",
+    "washer",
+    "dishwasher",
+    "crib",
+    "petfriendly"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-20",
+    "2026-12-21",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05"
+   ],
+   "owner": "own-1",
+   "rating": 4.86,
+   "reviews": [
+    {
+     "name": "Максим",
+     "rating": 5,
+     "date": "2026-06-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Юлія",
+     "rating": 5,
+     "date": "2026-07-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    },
+    {
+     "name": "Андрій",
+     "rating": 4,
+     "date": "2026-08-22",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-005",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "UA",
+   "city": "odesa",
+   "title": {
+    "uk": "Квартира біля парку Шевченка",
+    "en": "Flat by Shevchenko Park"
+   },
+   "description": {
+    "uk": "Трикімнатна квартира в новому будинку поруч парку Шевченка, до моря близько 15 хвилин пішки. Дві окремі спальні, кондиціонер у кожній кімнаті, балкон з видом на зелень. На першому поверсі будинку супермаркет.",
+    "en": "A three room flat in a new building next to Shevchenko Park, about 15 minutes on foot to the sea. Two separate bedrooms, air conditioning in every room and a balcony overlooking the trees. Supermarket on the ground floor."
+   },
+   "rooms": 3,
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "guests": 5,
+   "area": 75,
+   "priceNight": 55,
+   "priceMonth": 1240,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1618221639244-c1a8502c0eb9",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618221469555-7f3ad97540d6",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618219740975-d40978bb7378",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505693314120-0d443867891c",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1460317442991-0ec209397118",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 46.495,
+   "lng": 30.73081,
+   "address": "",
+   "distanceCenter": 2,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "washer",
+    "balcony",
+    "elevator"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05",
+    "2027-02-06"
+   ],
+   "owner": "own-1",
+   "rating": 4.83,
+   "reviews": [
+    {
+     "name": "Наталія",
+     "rating": 5,
+     "date": "2026-07-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Сергій",
+     "rating": 5,
+     "date": "2026-08-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-006",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "CZ",
+   "city": "prague",
+   "title": {
+    "uk": "Апартаменти на Виноградах",
+    "en": "Apartment in Vinohrady"
+   },
+   "description": {
+    "uk": "Світла квартира в одному з найзеленіших районів Праги, поруч площа Миру і трамвай до центру за 8 хвилин. Спальня з двоспальним ліжком, вітальня з диваном, повністю обладнана кухня. Поруч пекарні, парк Ригерови сади та фермерський ринок.",
+    "en": "A bright flat in one of the greenest districts of Prague, next to Náměstí Míru, 8 minutes by tram to the centre. Bedroom with a double bed, living room with a sofa and a fully equipped kitchen. Bakeries, Riegrovy Sady park and a farmers market nearby."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 65,
+   "priceNight": 82,
+   "priceMonth": 1850,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1618220048045-10a6dbdf83e0",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505691723518-36a5ac3be353",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505692952047-1a78307da8f2",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 50.08678,
+   "lng": 14.43904,
+   "address": "",
+   "distanceCenter": 2.9,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "dishwasher",
+    "elevator",
+    "workspace"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17",
+    "2027-02-18"
+   ],
+   "owner": "own-1",
+   "rating": 4.64,
+   "reviews": [
+    {
+     "name": "Тарас",
+     "rating": 5,
+     "date": "2026-08-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Марія",
+     "rating": 5,
+     "date": "2026-09-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    },
+    {
+     "name": "Максим",
+     "rating": 4,
+     "date": "2026-10-22",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-007",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "budget",
+   "longTerm": true,
+   "country": "CZ",
+   "city": "prague",
+   "title": {
+    "uk": "Студія для довгого проживання на Жижкові",
+    "en": "Long stay studio in Žižkov"
+   },
+   "description": {
+    "uk": "Компактна студія з окремою кухнею в районі Жижков. До головного вокзалу 10 хвилин пішки. Є пральна машина, робочий стіл і швидкий Wi‑Fi. Знижка при бронюванні від місяця.",
+    "en": "A compact studio with a separate kitchen in Žižkov. Ten minutes on foot to the main railway station. Washing machine, desk and fast Wi‑Fi. Discount for stays of a month or more."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 27,
+   "priceNight": 44,
+   "priceMonth": 770,
+   "cleaningFee": 18,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1560184897-ae75f418493e",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560449752-3fd4bdbe7df0",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1629079447777-1e605162dc8d",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 50.0642,
+   "lng": 14.4266,
+   "address": "",
+   "distanceCenter": 3.4,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "workspace"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-28",
+    "2026-12-29",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13"
+   ],
+   "owner": "own-1",
+   "rating": 4.79,
+   "reviews": [
+    {
+     "name": "Оксана",
+     "rating": 5,
+     "date": "2026-09-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Віктор",
+     "rating": 5,
+     "date": "2026-10-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-008",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "budget",
+   "longTerm": true,
+   "country": "CZ",
+   "city": "brno",
+   "title": {
+    "uk": "Тиха квартира біля парку Лужанки",
+    "en": "Quiet flat by Lužánky park"
+   },
+   "description": {
+    "uk": "Двокімнатна квартира в спокійному районі, до парку дві хвилини, до центру Брно 12 хвилин пішки. Окрема спальня, кухня з обідньою зоною та невеликий балкон. Підходить для навчання або роботи в місті.",
+    "en": "A two room flat in a calm area, two minutes from the park and 12 minutes on foot to Brno centre. Separate bedroom, kitchen with dining area and a small balcony. Suitable for studying or working in the city."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 3,
+   "area": 50,
+   "priceNight": 41,
+   "priceMonth": 710,
+   "cleaningFee": 18,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1615971677499-5467cbab01c0",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1583845112203-29329902332e",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600566752229-250ed79470f8",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1574362848149-11496d93a7c7",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 49.19637,
+   "lng": 16.61742,
+   "address": "",
+   "distanceCenter": 0.8,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "balcony"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-14",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17",
+    "2027-02-18",
+    "2027-02-19"
+   ],
+   "owner": "own-1",
+   "rating": 4.68,
+   "reviews": [
+    {
+     "name": "Дмитро",
+     "rating": 5,
+     "date": "2026-10-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Олена",
+     "rating": 5,
+     "date": "2026-03-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    },
+    {
+     "name": "Тарас",
+     "rating": 4,
+     "date": "2026-04-22",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-009",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": true,
+   "country": "PL",
+   "city": "warsaw",
+   "title": {
+    "uk": "Сучасна квартира на Мокотові",
+    "en": "Modern flat in Mokotów"
+   },
+   "description": {
+    "uk": "Квартира в новому житловому комплексі з охороною та підземним паркінгом. До метро 6 хвилин, до центру 15 хвилин. Окрема спальня, вітальня з кухнею, посудомийна та пральна машини. Добрий варіант для переїзду в Польщу.",
+    "en": "A flat in a new gated building with underground parking. Six minutes to the metro, 15 minutes to the centre. Separate bedroom, open plan living room and kitchen, dishwasher and washing machine. A good choice when moving to Poland."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 58,
+   "priceNight": 64,
+   "priceMonth": 1110,
+   "cleaningFee": 30,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1501183638710-841dd1904471",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1586105251261-72a756497a11",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1502005097973-6a7082348e28",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1523217582562-09d0def993a6",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 52.23052,
+   "lng": 21.00612,
+   "address": "",
+   "distanceCenter": 3.9,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "dishwasher",
+    "elevator",
+    "parking"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-02-15",
+    "2027-02-16"
+   ],
+   "owner": "own-1",
+   "rating": 4.7,
+   "reviews": [
+    {
+     "name": "Юлія",
+     "rating": 5,
+     "date": "2026-03-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Андрій",
+     "rating": 5,
+     "date": "2026-04-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-010",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "budget",
+   "longTerm": false,
+   "country": "PL",
+   "city": "krakow",
+   "title": {
+    "uk": "Студія біля Казимежа",
+    "en": "Studio near Kazimierz"
+   },
+   "description": {
+    "uk": "Затишна студія за кілька хвилин від Казимежа і Вісли. Ліжко з ортопедичним матрацом, кухонний куточок, кавоварка та робоче місце. Поруч трамвай до Старого міста.",
+    "en": "A cosy studio a few minutes from Kazimierz and the Vistula. Orthopaedic mattress, kitchenette, coffee machine and a work desk. Tram to the Old Town nearby."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 30,
+   "priceNight": 39,
+   "priceMonth": 880,
+   "cleaningFee": 18,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1522444195799-478538b28823",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1484101403633-562f891dc89a",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1588046130717-0eb0c9a3ba15",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1574739782594-db4ead022697",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1460317442991-0ec209397118",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 50.07417,
+   "lng": 19.94458,
+   "address": "",
+   "distanceCenter": 2.3,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "workspace",
+    "coffee"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04"
+   ],
+   "owner": "own-1",
+   "rating": 4.73,
+   "reviews": [
+    {
+     "name": "Сергій",
+     "rating": 5,
+     "date": "2026-04-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Ірина",
+     "rating": 5,
+     "date": "2026-05-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    },
+    {
+     "name": "Дмитро",
+     "rating": 4,
+     "date": "2026-06-22",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-011",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": true,
+   "country": "PL",
+   "city": "krakow",
+   "title": {
+    "uk": "Сімейна квартира на Подгужі",
+    "en": "Family flat in Podgórze"
+   },
+   "description": {
+    "uk": "Трикімнатна квартира для сім'ї: дві спальні, дитяче ліжечко, кухня з великим столом. Поруч дитячий майданчик, парк Беднарського і школа. До центру 10 хвилин трамваєм.",
+    "en": "A three room family flat: two bedrooms, a baby cot and a kitchen with a big table. Playground, Bednarski Park and a school nearby. Ten minutes by tram to the centre."
+   },
+   "rooms": 3,
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "guests": 5,
+   "area": 72,
+   "priceNight": 68,
+   "priceMonth": 1180,
+   "cleaningFee": 30,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505873242700-f289a29e1e0f",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1584622781564-1d987f7333c1",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1592229505726-ca121723b8ef",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560448075-bb485b067938",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560440021-33f9b867899d",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 50.05222,
+   "lng": 19.93301,
+   "address": "",
+   "distanceCenter": 0.6,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "dishwasher",
+    "crib",
+    "balcony"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-02"
+   ],
+   "owner": "own-1",
+   "rating": 4.62,
+   "reviews": [
+    {
+     "name": "Марія",
+     "rating": 5,
+     "date": "2026-05-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Максим",
+     "rating": 5,
+     "date": "2026-06-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-012",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "budget",
+   "longTerm": true,
+   "country": "PL",
+   "city": "wroclaw",
+   "title": {
+    "uk": "Квартира біля Ринку у Вроцлаві",
+    "en": "Flat near the Market Square in Wrocław"
+   },
+   "description": {
+    "uk": "Двокімнатна квартира у п'яти хвилинах від Ринку. Спальня, вітальня з розкладним диваном, кухня та ліфт у будинку. Зручне розташування для прогулянок і роботи в центрі.",
+    "en": "A two room flat five minutes from the Market Square. Bedroom, living room with a sofa bed, kitchen and a lift in the building. Convenient for walks and work in the centre."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 52,
+   "priceNight": 46,
+   "priceMonth": 800,
+   "cleaningFee": 18,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1600210492493-0946911123ea",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1595514535415-dae8580c416c",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 51.11174,
+   "lng": 17.03837,
+   "address": "",
+   "distanceCenter": 1.4,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "elevator"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19"
+   ],
+   "owner": "own-1",
+   "rating": 4.81,
+   "reviews": [
+    {
+     "name": "Віктор",
+     "rating": 5,
+     "date": "2026-06-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Наталія",
+     "rating": 5,
+     "date": "2026-07-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    },
+    {
+     "name": "Сергій",
+     "rating": 4,
+     "date": "2026-08-22",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-013",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": true,
+   "country": "DE",
+   "city": "berlin",
+   "title": {
+    "uk": "Квартира в Пренцлауер Берг",
+    "en": "Apartment in Prenzlauer Berg"
+   },
+   "description": {
+    "uk": "Квартира в класичному берлінському будинку з дерев'яною підлогою і високими стелями. Поруч кав'ярні, парк Мауерпарк і зупинка U2. Є балкон у двір, робочий стіл і пральна машина. Реєстрація для довгого проживання за домовленістю.",
+    "en": "A flat in a classic Berlin building with wooden floors and high ceilings. Cafés, Mauerpark and the U2 line nearby. Balcony to the courtyard, desk and washing machine. Registration for long stays by arrangement."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 3,
+   "area": 60,
+   "priceNight": 92,
+   "priceMonth": 1600,
+   "cleaningFee": 30,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1566665797739-1674de7a421a",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1565538810643-b5bdb714032a",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600607688066-890987f18a86",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+     "cat": "balcony"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1574362848149-11496d93a7c7",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 52.52791,
+   "lng": 13.40491,
+   "address": "",
+   "distanceCenter": 2.5,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "workspace",
+    "balcony"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14"
+   ],
+   "owner": "own-1",
+   "rating": 4.94,
+   "reviews": [
+    {
+     "name": "Олена",
+     "rating": 5,
+     "date": "2026-07-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Тарас",
+     "rating": 5,
+     "date": "2026-08-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-014",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "comfort",
+   "longTerm": false,
+   "country": "DE",
+   "city": "munich",
+   "title": {
+    "uk": "Сімейні апартаменти біля Англійського саду",
+    "en": "Family apartment near the English Garden"
+   },
+   "description": {
+    "uk": "Простора квартира для сім'ї у районі Швабінг. Дві спальні, вітальня з обідньою зоною, кухня з посудомийною машиною. До Англійського саду 7 хвилин пішки, поруч метро U3 і U6.",
+    "en": "A spacious family flat in Schwabing. Two bedrooms, living room with dining area and a kitchen with a dishwasher. Seven minutes on foot to the English Garden, U3 and U6 nearby."
+   },
+   "rooms": 3,
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "guests": 5,
+   "area": 80,
+   "priceNight": 125,
+   "priceMonth": 2810,
+   "cleaningFee": 45,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1578898886225-c7c894047899",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1559599238-308793637427",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1588854337236-6889d631faa8",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1523217582562-09d0def993a6",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 48.13245,
+   "lng": 11.57359,
+   "address": "",
+   "distanceCenter": 3.4,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "dishwasher",
+    "elevator",
+    "crib",
+    "parking"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "moderate",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11",
+    "2027-02-12",
+    "2027-02-13"
+   ],
+   "owner": "own-1",
+   "rating": 4.79,
+   "reviews": [
+    {
+     "name": "Андрій",
+     "rating": 5,
+     "date": "2026-08-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Оксана",
+     "rating": 5,
+     "date": "2026-09-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    },
+    {
+     "name": "Віктор",
+     "rating": 4,
+     "date": "2026-10-22",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-015",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "comfort",
+   "longTerm": false,
+   "country": "FR",
+   "city": "paris",
+   "title": {
+    "uk": "Студія на Монмартрі",
+    "en": "Studio in Montmartre"
+   },
+   "description": {
+    "uk": "Світла студія на четвертому поверсі з ліфтом, у кількох хвилинах від базиліки Сакре-Кер. Двоспальне ліжко, кухонний куточок, кавоварка і стіл біля вікна. Поруч метро Abbesses і місцеві пекарні.",
+    "en": "A bright fourth floor studio with a lift, a few minutes from Sacré‑Cœur. Double bed, kitchenette, coffee machine and a desk by the window. Abbesses metro and local bakeries nearby."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 34,
+   "priceNight": 118,
+   "priceMonth": 2660,
+   "cleaningFee": 45,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616627561839-074385245ff6",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1460317442991-0ec209397118",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 48.85466,
+   "lng": 2.35254,
+   "address": "",
+   "distanceCenter": 2.1,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "workspace",
+    "coffee",
+    "elevator"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "moderate",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-02"
+   ],
+   "owner": "own-1",
+   "rating": 4.55,
+   "reviews": [
+    {
+     "name": "Ірина",
+     "rating": 5,
+     "date": "2026-09-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Дмитро",
+     "rating": 5,
+     "date": "2026-10-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-016",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "FR",
+   "city": "nice",
+   "title": {
+    "uk": "Квартира в п'яти хвилинах від моря",
+    "en": "Flat five minutes from the sea"
+   },
+   "description": {
+    "uk": "Двокімнатна квартира з кондиціонером і балконом, до Англійської набережної 5 хвилин пішки. Окрема спальня, вітальня з диваном, кухня. Поруч ринок Кур Салея і зупинка трамвая.",
+    "en": "A two room flat with air conditioning and a balcony, five minutes on foot to the Promenade des Anglais. Separate bedroom, living room with a sofa and a kitchen. Cours Saleya market and the tram nearby."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 50,
+   "priceNight": 95,
+   "priceMonth": 2140,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1600566753104-685f4f24cb4d",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1631679706909-1844bbd07221",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1531835551805-16d864c8d311",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1629079447777-1e605162dc8d",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+     "cat": "balcony"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 43.71882,
+   "lng": 7.27388,
+   "address": "",
+   "distanceCenter": 3.6,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "washer",
+    "balcony"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17",
+    "2027-02-18",
+    "2027-02-19"
+   ],
+   "owner": "own-1",
+   "rating": 4.79,
+   "reviews": [
+    {
+     "name": "Максим",
+     "rating": 5,
+     "date": "2026-10-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Юлія",
+     "rating": 5,
+     "date": "2026-03-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    },
+    {
+     "name": "Андрій",
+     "rating": 4,
+     "date": "2026-04-22",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-017",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "IT",
+   "city": "rome",
+   "title": {
+    "uk": "Квартира в Трастевере",
+    "en": "Apartment in Trastevere"
+   },
+   "description": {
+    "uk": "Квартира на тихій вулиці Трастевере, до річки Тибр три хвилини. Кондиціонер, окрема спальня, вітальня і кухня з кавоваркою. Поруч траторії, пекарні та міст до історичного центру.",
+    "en": "A flat on a quiet street in Trastevere, three minutes from the Tiber. Air conditioning, separate bedroom, living room and a kitchen with a coffee maker. Trattorias, bakeries and a bridge to the historic centre nearby."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 62,
+   "priceNight": 98,
+   "priceMonth": 2210,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1616046229478-9901c5536a45",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616137466211-f939a420be84",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560440021-33f9b867899d",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 41.90541,
+   "lng": 12.50873,
+   "address": "",
+   "distanceCenter": 1.6,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "washer",
+    "coffee"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17"
+   ],
+   "owner": "own-1",
+   "rating": 4.76,
+   "reviews": [
+    {
+     "name": "Наталія",
+     "rating": 5,
+     "date": "2026-03-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Сергій",
+     "rating": 5,
+     "date": "2026-04-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-018",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "mid",
+   "longTerm": true,
+   "country": "IT",
+   "city": "milan",
+   "title": {
+    "uk": "Студія в районі Ізола",
+    "en": "Studio in Isola"
+   },
+   "description": {
+    "uk": "Сучасна студія в районі Ізола, до вокзалу Гарібальді 8 хвилин пішки. Кондиціонер, робоче місце, пральна машина. Добрий варіант для роботи в Мілані на кілька тижнів.",
+    "en": "A modern studio in Isola, 8 minutes on foot to Garibaldi station. Air conditioning, workspace and washing machine. A good option for working in Milan for a few weeks."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 33,
+   "priceNight": 79,
+   "priceMonth": 1370,
+   "cleaningFee": 30,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1617103996702-96ff29b1c467",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1574362848149-11496d93a7c7",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 45.4608,
+   "lng": 9.18206,
+   "address": "",
+   "distanceCenter": 3.7,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "workspace",
+    "washer"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23"
+   ],
+   "owner": "own-1",
+   "rating": 4.92,
+   "reviews": [
+    {
+     "name": "Тарас",
+     "rating": 5,
+     "date": "2026-04-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Марія",
+     "rating": 5,
+     "date": "2026-05-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    },
+    {
+     "name": "Максим",
+     "rating": 4,
+     "date": "2026-06-22",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-019",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "ES",
+   "city": "barcelona",
+   "title": {
+    "uk": "Квартира в Ешампле з балконом",
+    "en": "Eixample flat with a balcony"
+   },
+   "description": {
+    "uk": "Простора квартира з двома спальнями і класичним балконом на вулицю. Кондиціонер, ліфт, кухня з великим столом. До Саграда Фамілія 10 хвилин пішки, поруч метро і ринок.",
+    "en": "A spacious flat with two bedrooms and a classic street balcony. Air conditioning, lift and a kitchen with a large table. Ten minutes on foot to the Sagrada Família, metro and a market nearby."
+   },
+   "rooms": 3,
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "guests": 6,
+   "area": 85,
+   "priceNight": 115,
+   "priceMonth": 2590,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618221639244-c1a8502c0eb9",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618221469555-7f3ad97540d6",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600566752229-250ed79470f8",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+     "cat": "balcony"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1523217582562-09d0def993a6",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 41.3951,
+   "lng": 2.1754,
+   "address": "",
+   "distanceCenter": 1.1,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "washer",
+    "balcony",
+    "elevator",
+    "crib"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29"
+   ],
+   "owner": "own-1",
+   "rating": 4.76,
+   "reviews": [
+    {
+     "name": "Оксана",
+     "rating": 5,
+     "date": "2026-05-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Віктор",
+     "rating": 5,
+     "date": "2026-06-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-020",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "budget",
+   "longTerm": true,
+   "country": "ES",
+   "city": "madrid",
+   "title": {
+    "uk": "Студія в Маласанья",
+    "en": "Studio in Malasaña"
+   },
+   "description": {
+    "uk": "Студія з кондиціонером у жвавому районі Маласанья. Зручне ліжко, кухонний куточок і робочий стіл. Пішки до Гран Віа і парку Ретіро на метро 10 хвилин.",
+    "en": "A studio with air conditioning in lively Malasaña. Comfortable bed, kitchenette and a work desk. Walk to Gran Vía, 10 minutes by metro to Retiro Park."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 30,
+   "priceNight": 52,
+   "priceMonth": 900,
+   "cleaningFee": 18,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1618219740975-d40978bb7378",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618220048045-10a6dbdf83e0",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1502005097973-6a7082348e28",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560448075-bb485b067938",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1460317442991-0ec209397118",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 40.40918,
+   "lng": -3.71423,
+   "address": "",
+   "distanceCenter": 2.3,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "workspace"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11"
+   ],
+   "owner": "own-1",
+   "rating": 4.83,
+   "reviews": [
+    {
+     "name": "Дмитро",
+     "rating": 5,
+     "date": "2026-06-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Олена",
+     "rating": 5,
+     "date": "2026-07-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    },
+    {
+     "name": "Тарас",
+     "rating": 4,
+     "date": "2026-08-22",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-021",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": true,
+   "country": "AT",
+   "city": "vienna",
+   "title": {
+    "uk": "Класична квартира біля Рінгу",
+    "en": "Classic flat near the Ring"
+   },
+   "description": {
+    "uk": "Квартира у віденському будинку з ліфтом, до Рінгу та Музейного кварталу 10 хвилин пішки. Окрема спальня, світла вітальня і кухня з посудомийною машиною. Знижки для проживання від місяця.",
+    "en": "A flat in a Viennese building with a lift, 10 minutes on foot to the Ring and the MuseumsQuartier. Separate bedroom, bright living room and a kitchen with a dishwasher. Discounts for monthly stays."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 64,
+   "priceNight": 89,
+   "priceMonth": 1550,
+   "cleaningFee": 30,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1505691723518-36a5ac3be353",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560184897-ae75f418493e",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1574739782594-db4ead022697",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1595514535415-dae8580c416c",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 48.21311,
+   "lng": 16.38222,
+   "address": "",
+   "distanceCenter": 1,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "dishwasher",
+    "elevator"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-02-05",
+    "2027-02-06"
+   ],
+   "owner": "own-1",
+   "rating": 4.55,
+   "reviews": [
+    {
+     "name": "Юлія",
+     "rating": 5,
+     "date": "2026-07-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Андрій",
+     "rating": 5,
+     "date": "2026-08-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-022",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "comfort",
+   "longTerm": false,
+   "country": "NL",
+   "city": "amsterdam",
+   "title": {
+    "uk": "Квартира біля каналу в Йордані",
+    "en": "Canal side flat in Jordaan"
+   },
+   "description": {
+    "uk": "Квартира в традиційному будинку біля каналу. Вітальня з великими вікнами, окрема спальня, кухня і робоче місце. Поруч ринок Нордермаркт і кав'ярні. Сходи круті, як у більшості старих будинків Амстердама.",
+    "en": "A flat in a traditional canal house. Living room with large windows, separate bedroom, kitchen and workspace. Noordermarkt and cafés nearby. Steep stairs, as in most old Amsterdam houses."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 3,
+   "area": 58,
+   "priceNight": 145,
+   "priceMonth": 3260,
+   "cleaningFee": 45,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1560449752-3fd4bdbe7df0",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556020685-ae41abfc9365",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600607688066-890987f18a86",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 52.36777,
+   "lng": 4.89162,
+   "address": "",
+   "distanceCenter": 2.3,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "workspace",
+    "coffee"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "moderate",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17"
+   ],
+   "owner": "own-1",
+   "rating": 4.93,
+   "reviews": [
+    {
+     "name": "Сергій",
+     "rating": 5,
+     "date": "2026-08-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Ірина",
+     "rating": 5,
+     "date": "2026-09-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    },
+    {
+     "name": "Дмитро",
+     "rating": 4,
+     "date": "2026-10-22",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-023",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "budget",
+   "longTerm": true,
+   "country": "BE",
+   "city": "brussels",
+   "title": {
+    "uk": "Квартира біля Європейського кварталу",
+    "en": "Flat near the European Quarter"
+   },
+   "description": {
+    "uk": "Двокімнатна квартира в районі Еттербек, до інституцій ЄС 10 хвилин пішки. Окрема спальня, робочий стіл, пральна машина. Підходить для стажування та тривалих відряджень.",
+    "en": "A two room flat in Etterbeek, 10 minutes on foot to the EU institutions. Separate bedroom, desk and washing machine. Suitable for internships and long business trips."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 3,
+   "area": 50,
+   "priceNight": 62,
+   "priceMonth": 1080,
+   "cleaningFee": 18,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1615971677499-5467cbab01c0",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1501183638710-841dd1904471",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1574362848149-11496d93a7c7",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 50.8479,
+   "lng": 4.36233,
+   "address": "",
+   "distanceCenter": 1.7,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "elevator",
+    "workspace"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-02-15",
+    "2027-02-16"
+   ],
+   "owner": "own-1",
+   "rating": 4.6,
+   "reviews": [
+    {
+     "name": "Марія",
+     "rating": 5,
+     "date": "2026-09-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Максим",
+     "rating": 5,
+     "date": "2026-10-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-024",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "comfort",
+   "longTerm": false,
+   "country": "CH",
+   "city": "zurich",
+   "title": {
+    "uk": "Студія біля озера",
+    "en": "Studio near the lake"
+   },
+   "description": {
+    "uk": "Охайна студія в районі Зеефельд, до Цюрихського озера 5 хвилин. Двоспальне ліжко, повноцінна кухня, пральна машина і робоче місце. Трамвай до центру за кілька хвилин.",
+    "en": "A neat studio in Seefeld, 5 minutes from Lake Zurich. Double bed, full kitchen, washing machine and workspace. Tram to the centre in a few minutes."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 38,
+   "priceNight": 135,
+   "priceMonth": 3040,
+   "cleaningFee": 45,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1522444195799-478538b28823",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1565538810643-b5bdb714032a",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1523217582562-09d0def993a6",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 47.37804,
+   "lng": 8.54476,
+   "address": "",
+   "distanceCenter": 2.8,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "workspace",
+    "elevator"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "moderate",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05"
+   ],
+   "owner": "own-1",
+   "rating": 4.71,
+   "reviews": [
+    {
+     "name": "Віктор",
+     "rating": 5,
+     "date": "2026-10-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Наталія",
+     "rating": 5,
+     "date": "2026-03-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    },
+    {
+     "name": "Сергій",
+     "rating": 4,
+     "date": "2026-04-22",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-025",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "studio",
+   "tier": "budget",
+   "longTerm": true,
+   "country": "SK",
+   "city": "bratislava",
+   "title": {
+    "uk": "Студія біля Старого міста",
+    "en": "Studio near the Old Town"
+   },
+   "description": {
+    "uk": "Студія за 10 хвилин пішки від Старого міста Братислави. Ліжко, кухонний куточок, пральна машина і стіл. Найдоступніший варіант для проживання на місяць.",
+    "en": "A studio 10 minutes on foot from Bratislava Old Town. Bed, kitchenette, washing machine and desk. The most affordable option for a monthly stay."
+   },
+   "rooms": 1,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 2,
+   "area": 28,
+   "priceNight": 36,
+   "priceMonth": 630,
+   "cleaningFee": 18,
+   "discountWeek": 10,
+   "discountMonth": 30,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1484101403633-562f891dc89a",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1588854337236-6889d631faa8",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1629079447777-1e605162dc8d",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+     "cat": "work"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1460317442991-0ec209397118",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 48.15138,
+   "lng": 17.11884,
+   "address": "",
+   "distanceCenter": 0.9,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "workspace",
+    "washer"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05",
+    "2027-02-14",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17",
+    "2027-02-18"
+   ],
+   "owner": "own-1",
+   "rating": 4.86,
+   "reviews": [
+    {
+     "name": "Олена",
+     "rating": 5,
+     "date": "2026-03-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Тарас",
+     "rating": 5,
+     "date": "2026-04-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-026",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "PT",
+   "city": "lisbon",
+   "title": {
+    "uk": "Квартира в Алфамі з видом на дахи",
+    "en": "Alfama flat with rooftop views"
+   },
+   "description": {
+    "uk": "Квартира в історичній Алфамі з балконом і видом на черепичні дахи. Окрема спальня, вітальня, кухня з кавоваркою. Поруч трамвай 28 і оглядові майданчики.",
+    "en": "A flat in historic Alfama with a balcony overlooking the tiled roofs. Separate bedroom, living room and a kitchen with a coffee maker. Tram 28 and viewpoints nearby."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 60,
+   "priceNight": 88,
+   "priceMonth": 1980,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1505873242700-f289a29e1e0f",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1584622781564-1d987f7333c1",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600210492493-0946911123ea",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560440021-33f9b867899d",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 38.72627,
+   "lng": -9.14474,
+   "address": "",
+   "distanceCenter": 1.8,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "washer",
+    "balcony",
+    "coffee"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17"
+   ],
+   "owner": "own-1",
+   "rating": 4.88,
+   "reviews": [
+    {
+     "name": "Андрій",
+     "rating": 5,
+     "date": "2026-04-04",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    },
+    {
+     "name": "Оксана",
+     "rating": 5,
+     "date": "2026-05-13",
+     "text": "Тихо, затишно, гарна кухня. Для роботи з ноутбуком теж усе є.",
+     "demo": true
+    },
+    {
+     "name": "Віктор",
+     "rating": 4,
+     "date": "2026-06-22",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-027",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "house",
+   "tier": "mid",
+   "longTerm": false,
+   "country": "HR",
+   "city": "split",
+   "title": {
+    "uk": "Сімейний будинок біля моря",
+    "en": "Family house by the sea"
+   },
+   "description": {
+    "uk": "Простий і світлий будинок у районі Жнян, до пляжу 6 хвилин пішки. Дві спальні, вітальня з кухнею, тераса і паркування. Кондиціонер у кожній кімнаті. До центру Спліта 10 хвилин автобусом.",
+    "en": "A simple, bright house in Žnjan, 6 minutes on foot to the beach. Two bedrooms, open plan living room and kitchen, terrace and parking. Air conditioning in every room. Ten minutes by bus to Split centre."
+   },
+   "rooms": 3,
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "guests": 6,
+   "area": 95,
+   "priceNight": 110,
+   "priceMonth": 2480,
+   "cleaningFee": 30,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
+     "cat": "exterior"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505693314120-0d443867891c",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+     "cat": "dining"
+    }
+   ],
+   "video": "",
+   "lat": 43.49793,
+   "lng": 16.4394,
+   "address": "",
+   "distanceCenter": 2.7,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "parking",
+    "washer",
+    "balcony",
+    "crib"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-08",
+    "2026-12-09",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "owner": "own-1",
+   "rating": 4.75,
+   "reviews": [
+    {
+     "name": "Ірина",
+     "rating": 5,
+     "date": "2026-05-04",
+     "text": "Квартира навіть краща, ніж на фото. Дякуємо за теплий прийом.",
+     "demo": true
+    },
+    {
+     "name": "Дмитро",
+     "rating": 5,
+     "date": "2026-06-13",
+     "text": "Зручне ліжко і швидкий інтернет. Ціна відповідає якості.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  },
+  {
+   "id": "ed-028",
+   "status": "published",
+   "demo": true,
+   "bookable": false,
+   "type": "apartment",
+   "tier": "budget",
+   "longTerm": false,
+   "country": "GR",
+   "city": "athens",
+   "title": {
+    "uk": "Квартира з видом на Акрополь",
+    "en": "Flat with an Acropolis view"
+   },
+   "description": {
+    "uk": "Двокімнатна квартира в районі Кукакі з балконом, звідки видно Акрополь. Кондиціонер, окрема спальня, кухня. До метро Сингру-Фікс 4 хвилини пішки.",
+    "en": "A two room flat in Koukaki with a balcony that looks at the Acropolis. Air conditioning, separate bedroom and a kitchen. Four minutes on foot to Syngrou‑Fix metro."
+   },
+   "rooms": 2,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "guests": 4,
+   "area": 55,
+   "priceNight": 49,
+   "priceMonth": 1100,
+   "cleaningFee": 18,
+   "discountWeek": 5,
+   "discountMonth": 15,
+   "minNights": 2,
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+     "cat": "living"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1505692952047-1a78307da8f2",
+     "cat": "bedroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+     "cat": "kitchen"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+     "cat": "bathroom"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9",
+     "cat": "dining"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+     "cat": "balcony"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+     "cat": "exterior"
+    }
+   ],
+   "video": "",
+   "lat": 37.98352,
+   "lng": 23.73535,
+   "address": "",
+   "distanceCenter": 2,
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "heating",
+    "selfcheckin",
+    "tv",
+    "ac",
+    "balcony",
+    "washer"
+   ],
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "rules": {
+    "uk": "Без вечірок. Не палити в приміщенні. Тиша після 22:00.",
+    "en": "No parties. No smoking indoors. Quiet hours after 22:00."
+   },
+   "cancellation": "flexible",
+   "instructions": {
+    "uk": "Шафка з ключами біля вхідних дверей. Введіть PIN-код, візьміть ключ і закрийте шафку. При виїзді покладіть ключ назад.",
+    "en": "The key lockbox is next to the entrance door. Enter the PIN, take the key and close the box. Put the key back when you leave."
+   },
+   "blocked": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11"
+   ],
+   "owner": "own-1",
+   "rating": 4.66,
+   "reviews": [
+    {
+     "name": "Максим",
+     "rating": 5,
+     "date": "2026-06-04",
+     "text": "Чисто, тепло і все як на фото. Заселення через шафку пройшло за дві хвилини.",
+     "demo": true
+    },
+    {
+     "name": "Юлія",
+     "rating": 5,
+     "date": "2026-07-13",
+     "text": "Дуже зручне розташування, поруч транспорт і магазини. Повернемось ще.",
+     "demo": true
+    },
+    {
+     "name": "Андрій",
+     "rating": 4,
+     "date": "2026-08-22",
+     "text": "Господар швидко відповідав, інструкція була зрозуміла. Рекомендую для сім'ї.",
+     "demo": true
+    }
+   ],
+   "createdAt": "2026-11-26"
+  }
+ ]
+}

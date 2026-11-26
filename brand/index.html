@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фірмовий стиль | EuroDim</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/app.css">
+<style>
+  body { padding-bottom: 60px; }
+  .sw { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .sw div { border-radius: 18px; padding: 70px 14px 12px; font-size: 13px; border: 1px solid var(--line); }
+  .kit { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .kit canvas, .kit img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); background: #fff; display: block; }
+  .bio { white-space: pre-wrap; background: var(--surface-2); border-radius: 12px; padding: 12px 14px; font-size: 14px; margin: 8px 0; }
+  .gen { display: grid; grid-template-columns: 340px 1fr; gap: 24px; align-items: start; }
+  @media (max-width: 860px) { .gen { grid-template-columns: 1fr; } }
+  #out { max-height: 78vh; width: auto; max-width: 100%; border-radius: 16px; box-shadow: var(--shadow-2); }
+  h2 { margin: 42px 0 14px; }
+</style>
+</head>
+<body>
+<header class="hdr"><div class="wrap hdr-in"><a class="logo" href="../"><img src="logo-mark.svg" alt="" width="34" height="34"><span>Euro<b>Dim</b></span></a><span class="muted small" style="margin-left:12px">Фірмовий стиль</span>
+  <div class="hdr-tools"><a class="btn btn-sm btn-ghost" href="../#/admin">Адмінка</a></div></div></header>
+<main class="wrap">
+  <h1 style="margin-top:28px">EuroDim brand kit</h1>
+  <p class="muted" style="max-width:60ch;margin-top:10px">Логотип, кольори, аватарки, обкладинки та шаблони для Instagram, Facebook, Telegram і TikTok. Кожну картинку можна завантажити кнопкою.</p>
+
+  <h2>Логотип</h2>
+  <div class="kit">
+    <div class="panel" style="display:grid;place-items:center;padding:36px"><img src="logo.svg" alt="EuroDim" style="border:0;max-width:260px"></div>
+    <div class="panel" style="display:grid;place-items:center;padding:36px;background:#1E3F7A"><img src="logo-mark.svg" alt="" style="border:0;width:110px"></div>
+    <div class="panel"><p class="small"><b>Ідея знака.</b> Дах і стіни, як простий символ дому. Жовті двері, як тепло і гостинність. Жовта крапка, як зірка Європи і сонце. Синій і жовтий поєднують кольори Європи та України без прямого копіювання прапорів.</p>
+      <div class="row"><a class="btn btn-sm btn-ghost" href="logo.svg" download>logo.svg</a><a class="btn btn-sm btn-ghost" href="logo-mark.svg" download>знак.svg</a><a class="btn btn-sm btn-ghost" href="avatar-1080.png" download>аватар 1080.png</a></div></div>
+  </div>
+
+  <h2>Кольори і шрифт</h2>
+  <div class="sw">
+    <div style="background:#1E3F7A;color:#fff"><b>Danube Blue</b><br>#1E3F7A</div>
+    <div style="background:#F2B33D"><b>Sunflower</b><br>#F2B33D</div>
+    <div style="background:#F8F6F1"><b>Ivory</b><br>#F8F6F1</div>
+    <div style="background:#15202E;color:#fff"><b>Ink</b><br>#15202E</div>
+    <div style="background:#E8EEF8"><b>Sky soft</b><br>#E8EEF8</div>
+    <div style="background:#E7EFE9"><b>Sage</b><br>#E7EFE9</div>
+  </div>
+  <p class="small muted" style="margin-top:12px">Шрифт: <b>Onest</b> (Google Fonts, безкоштовний, підтримує кирилицю та латиницю). Заголовки 700, текст 400 і 500. Кути заокруглені 16 до 32 px.</p>
+
+  <h2>Аватарки та обкладинки</h2>
+  <div class="kit" id="covers"></div>
+
+  <h2>Описи профілів</h2>
+  <div class="kit">
+    <div class="panel"><b>Instagram</b><div class="bio" id="bioIg">EuroDim · житло в Європі та Україні 🏠
+Квартири та будинки для поїздок і переїзду
+Самостійне заселення · підтримка українською
+👇 Обрати житло</div><button class="btn btn-sm btn-ghost" data-copy="bioIg">Копіювати</button></div>
+    <div class="panel"><b>Facebook</b><div class="bio" id="bioFb">EuroDim допомагає українцям знаходити охайне житло в Європі та Україні. Квартири, студії та будинки на кілька днів або на місяці. Зрозумілі ціни, безпечна оплата, заселення без зустрічі через шафку з ключами та підтримка рідною мовою.</div><button class="btn btn-sm btn-ghost" data-copy="bioFb">Копіювати</button></div>
+    <div class="panel"><b>Telegram канал</b><div class="bio" id="bioTg">EuroDim · житло в Європі та Україні
+Щодня нові квартири з цінами та фото. Прага, Варшава, Берлін, Відень, Київ, Львів та інші міста.
+Бронювання на сайті, питання в підтримку.</div><button class="btn btn-sm btn-ghost" data-copy="bioTg">Копіювати</button></div>
+    <div class="panel"><b>TikTok</b><div class="bio" id="bioTt">Житло в Європі для українців 🇪🇺🇺🇦
+Румтури квартир і чесні ціни
+Бронюй за посиланням 👇</div><button class="btn btn-sm btn-ghost" data-copy="bioTt">Копіювати</button></div>
+  </div>
+
+  <h2 id="generator">Генератор публікацій з квартир сайту</h2>
+  <div class="gen">
+    <div class="panel">
+      <div class="field"><label>Квартира</label><select class="select" id="gL"></select></div>
+      <div class="field" style="margin-top:12px"><label>Формат</label><select class="select" id="gF">
+        <option value="post">Instagram / Facebook пост 1080×1350</option>
+        <option value="square">Квадрат 1080×1080</option>
+        <option value="story">Stories / Reels / TikTok 1080×1920</option>
+        <option value="ad">Реклама Facebook 1200×628</option>
+        <option value="tg">Telegram пост 1280×720</option></select></div>
+      <div class="field" style="margin-top:12px"><label>Фото</label><select class="select" id="gP"></select></div>
+      <div class="field" style="margin-top:12px"><label>Заголовок (можна змінити)</label><input class="input" id="gT"></div>
+      <div class="field" style="margin-top:12px"><label>Підпис для публікації</label><textarea class="textarea" id="gC" style="min-height:170px"></textarea></div>
+      <div class="row" style="margin-top:14px"><button class="btn btn-primary" id="gD">Завантажити картинку</button><button class="btn btn-ghost" data-copy="gC">Копіювати текст</button></div>
+    </div>
+    <div><canvas id="out"></canvas></div>
+  </div>
+</main>
+<script>
+const BLUE = '#1E3F7A', AMBER = '#F2B33D', INK = '#15202E', IVORY = '#F8F6F1';
+const SITE = location.origin + location.pathname.replace(/brand\/?(index\.html)?$/, '');
+let cat;
+const imgCache = {};
+const loadImg = src => imgCache[src] || (imgCache[src] = new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = src; }));
+const photoUrl = (u, w) => u.includes('images.unsplash.com') ? `${u}?auto=format&fit=crop&w=${w}&q=80` : (u.startsWith('http') || u.startsWith('data:') ? u : SITE + u);
+function mark(ctx, x, y, s, bg = BLUE) {
+  const k = s / 64; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  ctx.fillStyle = bg; ctx.beginPath(); ctx.roundRect(0, 0, 64, 64, 18); ctx.fill();
+  ctx.strokeStyle = '#fff'; ctx.lineWidth = 5; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.beginPath(); ctx.moveTo(14, 31.5); ctx.lineTo(32, 16); ctx.lineTo(50, 31.5); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(19.5, 29); ctx.lineTo(19.5, 44.5); ctx.arcTo(19.5, 47.5, 22.5, 47.5, 3); ctx.lineTo(41.5, 47.5); ctx.arcTo(44.5, 47.5, 44.5, 44.5, 3); ctx.lineTo(44.5, 29); ctx.stroke();
+  ctx.fillStyle = AMBER; ctx.beginPath(); ctx.moveTo(27.5, 47.5); ctx.lineTo(27.5, 41.5); ctx.arc(32, 41.5, 4.5, Math.PI, 0); ctx.lineTo(36.5, 47.5); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.arc(48.5, 15.5, 3.6, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+}
+function word(ctx, x, y, size, color = INK) {
+  ctx.font = `700 ${size}px Onest`; ctx.fillStyle = color; ctx.textBaseline = 'alphabetic';
+  ctx.fillText('Euro', x, y); const w = ctx.measureText('Euro').width; ctx.fillStyle = color === INK ? BLUE : AMBER; ctx.fillText('Dim', x + w, y);
+}
+function cover(ctx, im, x, y, w, h) { const r = Math.max(w / im.width, h / im.height); const iw = im.width * r, ih = im.height * r; ctx.drawImage(im, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih); }
+function wrap(ctx, text, x, y, maxW, lh, maxLines = 3) {
+  const words = text.split(' '); let line = '', lines = [];
+  for (const w of words) { const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; }
+  lines.push(line); lines = lines.slice(0, maxLines); lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh)); return lines.length;
+}
+const L = o => (o && (o.uk || o.en || Object.values(o)[0])) || '';
+const cityOf = id => { for (const c of cat.countries) { const x = c.cities.find(y => y.id === id); if (x) return { city: L(x.name), country: L(c.name), flag: c.flag }; } return {}; };
+const eur = v => new Intl.NumberFormat('uk-UA', { style: 'currency', currency: 'EUR', currencyDisplay: 'narrowSymbol', maximumFractionDigits: 0 }).format(v);
+
+// Covers and avatars
+async function drawCovers() {
+  const host = document.getElementById('covers');
+  const items = [
+    ['Аватар (Instagram, Facebook, Telegram, TikTok)', 1080, 1080, (c, w, h) => { c.fillStyle = BLUE; c.fillRect(0, 0, w, h); mark(c, w * .14, h * .14, w * .72); }],
+    ['Обкладинка Facebook 1640×624', 1640, 624, async (c, w, h) => { c.fillStyle = IVORY; c.fillRect(0, 0, w, h); const ph = cat.listings.slice(0, 3);
+      for (let i = 0; i < 3; i++) { const im = await loadImg(photoUrl(ph[i].photos[0].url, 700)); c.save(); c.beginPath(); c.roundRect(860 + i * 250, 70, 230, 484, 28); c.clip(); cover(c, im, 860 + i * 250, 70, 230, 484); c.restore(); }
+      mark(c, 90, 150, 110); word(c, 90, 360, 96); c.font = '500 40px Onest'; c.fillStyle = '#3A4452'; c.fillText('Житло в Європі та Україні, як удома', 92, 430); }],
+    ['Обкладинка Telegram / YouTube 1280×720', 1280, 720, async (c, w, h) => { const im = await loadImg(photoUrl(cat.listings[5].photos[0].url, 1400)); cover(c, im, 0, 0, w, h); c.fillStyle = 'rgba(21,32,46,.55)'; c.fillRect(0, 0, w, h); mark(c, 80, 80, 120); word(c, 80, 560, 110, '#fff'); c.font = '500 40px Onest'; c.fillStyle = '#fff'; c.fillText('Квартири та будинки для українців у Європі', 84, 630); }],
+    ['Обкладинка Highlights Instagram', 1080, 1080, (c, w, h) => { c.fillStyle = IVORY; c.fillRect(0, 0, w, h); c.fillStyle = BLUE; c.beginPath(); c.arc(w / 2, h / 2, 380, 0, Math.PI * 2); c.fill(); c.font = '700 120px Onest'; c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText('Відгуки', w / 2, h / 2 + 40); c.textAlign = 'left'; }]
+  ];
+  for (const [name, w, h, fn] of items) {
+    const box = document.createElement('div'); box.className = 'panel'; box.innerHTML = `<b class="small">${name}</b>`;
+    const cv = document.createElement('canvas'); cv.width = w; cv.height = h; cv.style.marginTop = '10px'; box.appendChild(cv);
+    const b = document.createElement('button'); b.className = 'btn btn-sm btn-ghost'; b.style.marginTop = '10px'; b.textContent = 'Завантажити PNG'; b.onclick = () => dl(cv, name.split(' ')[0] + '-' + w + 'x' + h); box.appendChild(b);
+    host.appendChild(box);
+    try { await fn(cv.getContext('2d'), w, h); } catch (e) { console.warn(e); }
+  }
+}
+function dl(cv, name) { cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `eurodim-${name}.png`; a.click(); }, 'image/png'); }
+
+// Post generator
+const SIZES = { post: [1080, 1350], square: [1080, 1080], story: [1080, 1920], ad: [1200, 628], tg: [1280, 720] };
+const $ = id => document.getElementById(id);
+function caption(l) {
+  const c = cityOf(l.city);
+  const am = { wifi: 'Wi‑Fi', washer: 'пральна машина', workspace: 'робоче місце', balcony: 'балкон', ac: 'кондиціонер', parking: 'паркування', dishwasher: 'посудомийна машина', crib: 'дитяче ліжечко', petfriendly: 'можна з тваринами' };
+  const list = l.amenities.filter(a => am[a]).slice(0, 4).map(a => am[a]).join(', ');
+  const tag = s => '#' + String(s).replace(/[^\p{L}\p{N}]/gu, '');
+  return `${c.flag || ''} ${c.city}, ${c.country}\n${L(l.title)}\n\n${L(l.description).split('. ').slice(0, 2).join('. ').replace(/\.?$/, '.')}\n\n🏠 ${l.area} м², до ${l.guests} гостей\n✨ ${list}\n🔑 Самостійне заселення\n💶 від ${eur(l.priceNight)} за ніч${l.longTerm && l.priceMonth ? `, ${eur(l.priceMonth)} за місяць` : ''}\n\nБронювання: ${SITE}#/l/${l.id}\n\n#EuroDim ${tag(c.city)} ${tag('житло' + c.city)} #українцізакордоном #орендаквартири`;
+}
+async function render() {
+  const l = cat.listings.find(x => x.id === $('gL').value); const [w, h] = SIZES[$('gF').value]; const fmt = $('gF').value;
+  const cv = $('out'); cv.width = w; cv.height = h; const c = cv.getContext('2d');
+  const c0 = cityOf(l.city); const title = $('gT').value || L(l.title);
+  c.fillStyle = IVORY; c.fillRect(0, 0, w, h);
+  let im; try { im = await loadImg(photoUrl(l.photos[+$('gP').value || 0].url, Math.max(w, h))); } catch { }
+  const pad = Math.round(w * .055);
+  if (fmt === 'ad' || fmt === 'tg') {
+    const pw = Math.round(w * .56); if (im) { c.save(); c.beginPath(); c.roundRect(pad, pad, pw - pad, h - pad * 2, 28); c.clip(); cover(c, im, pad, pad, pw - pad, h - pad * 2); c.restore(); }
+    const x = pw + pad * .9, tw = w - x - pad;
+    mark(c, x, pad, 64); word(c, x + 80, pad + 48, 40);
+    c.fillStyle = '#6B7280'; c.font = `500 ${Math.round(h * .045)}px Onest`; c.fillText(`${c0.city}, ${c0.country}`, x, h * .38);
+    c.fillStyle = INK; c.font = `700 ${Math.round(h * .068)}px Onest`; const n = wrap(c, title, x, h * .38 + h * .09, tw, h * .08, 3);
+    c.fillStyle = BLUE; c.beginPath(); c.roundRect(x, h - pad - 84, Math.min(tw, 360), 84, 42); c.fill();
+    c.fillStyle = '#fff'; c.font = `700 34px Onest`; c.fillText(`від ${eur(l.priceNight)} / ніч`, x + 28, h - pad - 30);
+  } else {
+    const ph = fmt === 'story' ? h * .62 : h * .66;
+    if (im) { c.save(); c.beginPath(); c.roundRect(pad, pad, w - pad * 2, ph - pad, 40); c.clip(); cover(c, im, pad, pad, w - pad * 2, ph - pad); c.restore(); }
+    c.fillStyle = 'rgba(255,255,255,.94)'; c.beginPath(); c.roundRect(pad + 28, pad + 28, 300, 76, 38); c.fill(); mark(c, pad + 40, pad + 38, 56); word(c, pad + 108, pad + 80, 38);
+    c.fillStyle = AMBER; c.beginPath(); c.roundRect(w - pad - 330, ph - 120, 300, 86, 43); c.fill();
+    c.fillStyle = INK; c.font = '700 38px Onest'; c.textAlign = 'center'; c.fillText(`${eur(l.priceNight)} / ніч`, w - pad - 180, ph - 64); c.textAlign = 'left';
+    let y = ph + 70; c.fillStyle = '#6B7280'; c.font = '500 38px Onest'; c.fillText(`${c0.flag || ''} ${c0.city}, ${c0.country}`, pad, y);
+    c.fillStyle = INK; c.font = `700 ${fmt === 'story' ? 72 : 62}px Onest`; const n = wrap(c, title, pad, y + 84, w - pad * 2, fmt === 'story' ? 84 : 72, 3);
+    y += 84 + n * (fmt === 'story' ? 84 : 72) + 10;
+    c.fillStyle = '#3A4452'; c.font = '500 34px Onest'; c.fillText(`${l.area} м² · до ${l.guests} гостей · самостійне заселення`, pad, y);
+    if (fmt === 'story') { c.fillStyle = BLUE; c.beginPath(); c.roundRect(pad, h - pad - 120, w - pad * 2, 120, 60); c.fill(); c.fillStyle = '#fff'; c.font = '700 44px Onest'; c.textAlign = 'center'; c.fillText('Бронюйте на EuroDim', w / 2, h - pad - 45); c.textAlign = 'left'; }
+  }
+}
+async function init() {
+  cat = await (await fetch('../data/catalog.json?v=' + Date.now())).json();
+  try { const d = JSON.parse(localStorage.getItem('ed_draft')); if (d && d.listings) cat = d; } catch { }
+  await document.fonts.load('700 40px Onest'); await document.fonts.load('500 40px Onest');
+  $('gL').innerHTML = cat.listings.filter(l => l.status === 'published').map(l => `<option value="${l.id}">${cityOf(l.city).city}: ${L(l.title)}</option>`).join('');
+  const sync = () => { const l = cat.listings.find(x => x.id === $('gL').value); $('gP').innerHTML = l.photos.map((p, i) => `<option value="${i}">Фото ${i + 1} (${{ living: 'вітальня', bedroom: 'спальня', kitchen: 'кухня', bathroom: 'ванна', exterior: 'будинок', dining: 'обідня зона', work: 'робоче місце', balcony: 'балкон' }[p.cat] || p.cat})</option>`).join(''); $('gT').value = L(l.title); $('gC').value = caption(l); render(); };
+  $('gL').onchange = sync; $('gF').onchange = render; $('gP').onchange = render; $('gT').oninput = render;
+  $('gD').onclick = () => dl($('out'), $('gL').value + '-' + $('gF').value);
+  document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const el = $(b.dataset.copy); await navigator.clipboard.writeText(el.value ?? el.textContent); b.textContent = 'Скопійовано ✓'; setTimeout(() => b.textContent = 'Копіювати', 1500); });
+  sync(); drawCovers();
+}
+init();
+</script>
+</body>
+</html>
